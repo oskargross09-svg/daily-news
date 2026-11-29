@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-29",
+  "edition": "morning",
+  "category": "politics",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {
+    "Kuomintang": "Gwo-min-dahng",
+    "Chiang": "Jyang",
+    "Wan-an": "Wahn-ahn",
+    "Taichung": "Tie-chung",
+    "Ching-te": "Ching-duh"
+  },
+  "headline": {
+    "text": "Taiwan's ruling party gains in local elections",
+    "context": "The opposition keeps control of the capital, Taipei.",
+    "vo": "Taiwan's ruling party has won more cities and counties in local elections, but the opposition kept the capital, Taipei."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Taiwan"
+      ],
+      "bbox": [
+        116.8,
+        21.6,
+        123.4,
+        26.2
+      ],
+      "places": [
+        {
+          "name": "Taipei",
+          "lat": 25.033,
+          "lon": 121.5654,
+          "main": true
+        },
+        {
+          "name": "Taichung",
+          "lat": 24.1477,
+          "lon": 120.6736
+        }
+      ],
+      "labels": [
+        {
+          "name": "China",
+          "lat": 25.6,
+          "lon": 117.9
+        }
+      ],
+      "text": [
+        "Opposition keeps *Taipei*",
+        "Ruling party wins *Taichung*"
+      ],
+      "vo": "There, Mayor Chiang Wan-an of the opposition Kuomintang won a second term with about fifty-three percent of the vote. But the ruling party took Taichung, the second-largest city, from the Kuomintang."
+    },
+    {
+      "type": "stat",
+      "number": "9",
+      "label": "of 22 cities and counties won by the ruling DPP",
+      "text": "Up from *5* in 2022",
+      "vo": "President Lai Ching-te's Democratic Progressive Party won nine of twenty-two cities and counties, up from five in 2022."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "*33* Chinese warplanes near Taiwan before the vote",
+        "Next test: the *2028* presidential election"
+      ],
+      "vo": "China, which claims Taiwan, sent thirty-three warplanes towards the island before the vote, Taiwan says. Beijing rejects claims of interference. The result is seen as a test ahead of the 2028 presidential election."
+    }
+  ],
+  "title": "Taiwan's ruling party gains in local elections as opposition keeps Taipei",
+  "caption": "Taiwan's ruling Democratic Progressive Party won nine of 22 cities and counties in Saturday's local elections, up from five in 2022, while the opposition Kuomintang kept the capital, Taipei. China sent 33 warplanes towards the island before the vote, Taiwan says. The result is seen as a test ahead of the 2028 presidential election.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "taiwan",
+    "elections"
+  ]
+}
