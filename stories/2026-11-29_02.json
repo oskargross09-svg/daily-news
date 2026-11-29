@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-29",
+  "edition": "evening",
+  "category": "politics",
+  "source": "AP, Al Jazeera",
+  "voice": "af_heart",
+  "say": {
+    "Sánchez": "Sahnchess",
+    "Feijóo": "Fayhoh-oh",
+    "Núñez": "Noonyez"
+  },
+  "headline": {
+    "text": "Spain votes in snap election shaped by housing",
+    "context": "The far right could enter national government.",
+    "vo": "Spain is voting in a snap general election dominated by the housing crisis. Prime Minister Pedro Sánchez's Socialists face the conservative People's Party."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Spain"
+      ],
+      "places": [
+        {
+          "name": "Madrid",
+          "lat": 40.4168,
+          "lon": -3.7038,
+          "main": true
+        },
+        {
+          "name": "Barcelona",
+          "lat": 41.3874,
+          "lon": 2.1686
+        },
+        {
+          "name": "Seville",
+          "lat": 37.3891,
+          "lon": -5.9845
+        }
+      ],
+      "text": [
+        "Nearly *39 million* people can vote",
+        "Polls close at *8 pm* local time"
+      ],
+      "vo": "Nearly thirty-nine million people can vote. Polls close at eight in the evening local time, and the result is expected to be clear before midnight."
+    },
+    {
+      "type": "stat",
+      "number": "176",
+      "label": "of 350 seats needed for a majority in parliament",
+      "text": "Conservatives likely need *Vox* to govern",
+      "vo": "A majority needs one hundred seventy-six of three hundred fifty seats. Polls put Alberto Núñez Feijóo's People's Party ahead, but it is expected to need the far-right Vox party to govern."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Vote called after housing bills *failed*",
+        "Far right could govern for first time since *1975*"
+      ],
+      "vo": "Sánchez called the vote early, after parliament rejected his housing measures amid mass protests over rents and prices. If Vox joins a government, it would be the first time the far right has held national power since the end of Franco's dictatorship in 1975."
+    }
+  ],
+  "title": "Spain votes in snap election as far right eyes a role in government",
+  "caption": "Spain is voting in a snap general election dominated by the housing crisis, with Prime Minister Pedro Sánchez's Socialists facing Alberto Núñez Feijóo's People's Party. Polls suggest the PP would need the far-right Vox party to reach a majority of 176 seats, which would bring the far right into national government for the first time since 1975. Polls close at 8 pm local time and results are expected before midnight.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "spain",
+    "election"
+  ]
+}
