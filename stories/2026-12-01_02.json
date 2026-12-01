@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {
+    "Zelenskyy": "Zelensky",
+    "Kyiv": "Keev",
+    "Zaporizhzhia": "Zaporeezhia"
+  },
+  "headline": {
+    "text": "Russia hits Kyiv in daytime missile attack",
+    "context": "At least five people killed across Ukraine.",
+    "vo": "Russia has launched a daytime missile attack on Kyiv, part of a wave of strikes across Ukraine that killed at least five people, Ukrainian officials say."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Ukraine"],
+      "bbox": [22.0, 44.0, 40.5, 52.5],
+      "places": [
+        {"name": "Kyiv", "lat": 50.4501, "lon": 30.5234, "main": true},
+        {"name": "Zaporizhzhia", "lat": 47.8388, "lon": 35.1396},
+        {"name": "Odesa", "lat": 46.4825, "lon": 30.7233}
+      ],
+      "text": "*Four* killed in Kyiv, officials say",
+      "vo": "Officials say four people were killed in Kyiv, where bridges across the river were closed for hours. In Zaporizhzhia, a strike partly collapsed a residential building, killing one person. In Odesa, homes and a hospital were damaged."
+    },
+    {
+      "type": "stat",
+      "number": "40",
+      "label": "missiles fired, plus nearly 100 drones, Zelenskyy says",
+      "text": "Power cuts in *nine* regions",
+      "vo": "President Zelenskyy says Russia fired four ballistic missiles and thirty-six cruise missiles, as well as nearly one hundred drones. Power cuts hit nine regions after strikes on energy sites, officials say."
+    },
+    {
+      "type": "quote",
+      "quote": "Please take care of yourselves and respond to missile alerts.",
+      "who": "Volodymyr Zelenskyy",
+      "role": "President of Ukraine",
+      "vo": "Zelenskyy warned of the attack less than an hour before the first explosions in Kyiv. The strikes come as U.S.-led talks to end the war continue without a breakthrough."
+    }
+  ],
+  "title": "Russia launches daytime missile attack on Kyiv, killing at least five across Ukraine",
+  "caption": "Russia fired about 40 missiles and nearly 100 drones at Ukraine on Tuesday, President Zelenskyy says, including a daytime attack on Kyiv. Ukrainian officials say at least five people were killed, four of them in the capital, and strikes on energy sites cut power in nine regions. The attack comes as U.S.-led peace talks continue without a breakthrough.",
+  "hashtags": ["world", "news", "dailynews", "ukraine", "kyiv"]
+}
