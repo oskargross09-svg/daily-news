@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-01",
+  "edition": "morning",
+  "category": "politics",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {
+    "Jong Un": "Jong Oon",
+    "Xi": "Shee",
+    "Dandong": "Dahn-dong"
+  },
+  "headline": {
+    "text": "Kim Jong Un heads to China for a state visit",
+    "context": "First by a North Korean leader since 1982.",
+    "vo": "North Korean leader Kim Jong Un is travelling to Beijing by private train, for a state visit at the invitation of President Xi Jinping."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "North Korea",
+        "China"
+      ],
+      "bbox": [
+        113.0,
+        36.0,
+        129.5,
+        43.5
+      ],
+      "places": [
+        {
+          "name": "Pyongyang",
+          "lat": 39.0392,
+          "lon": 125.7625
+        },
+        {
+          "name": "Dandong",
+          "lat": 40.1244,
+          "lon": 124.394
+        },
+        {
+          "name": "Beijing",
+          "lat": 39.9042,
+          "lon": 116.4074,
+          "main": true
+        }
+      ],
+      "route": [
+        "Pyongyang",
+        "Dandong",
+        "Beijing"
+      ],
+      "text": "Crossed into China *overnight*",
+      "vo": "Kim left Pyongyang on Monday evening, state media say. His train crossed into China near the border city of Dandong overnight, and is expected in Beijing later on Tuesday."
+    },
+    {
+      "type": "stat",
+      "number": "44",
+      "label": "years since a North Korean leader's last state visit",
+      "text": "Kim's *seventh* trip to China as leader",
+      "vo": "It is Kim's seventh trip to China as leader, but his first with full state honours. The last North Korean leader to make a state visit was his grandfather, Kim Il Sung, in 1982."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Talks with *Xi Jinping* expected",
+        "Kim due home on *Thursday*"
+      ],
+      "vo": "China says the two leaders will hold talks on issues of common concern. Analysts say Xi could pass on messages to Donald Trump at the G20 summit in Miami this month. Kim is expected home on Thursday, South Korea's spy agency says."
+    }
+  ],
+  "title": "Kim Jong Un travels to China for his first state visit",
+  "caption": "North Korean leader Kim Jong Un left Pyongyang by private train for a state visit to China at the invitation of Xi Jinping, the first by a North Korean leader since 1982. The two leaders are expected to hold talks in Beijing. Analysts say Xi could pass on messages to Donald Trump at the G20 summit in Miami later this month.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "northkorea",
+    "china"
+  ]
+}
