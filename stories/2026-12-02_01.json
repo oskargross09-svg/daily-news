@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "edition": "morning",
+  "category": "economy",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {
+    "Buffett": "Buh-FET"
+  },
+  "headline": {
+    "text": "Investor Warren Buffett dies at 96",
+    "context": "Berkshire Hathaway says he died peacefully.",
+    "vo": "Warren Buffett, the investor who led Berkshire Hathaway for more than half a century, has died at the age of ninety-six. The company says he passed away peacefully on Tuesday."
+  },
+  "beats": [
+    {
+      "type": "statement",
+      "text": "Built a textile firm into a *$1 trillion* company",
+      "vo": "Known as the Oracle of Omaha, Buffett took over a struggling textile maker in the 1960s. He turned it into a group of businesses worth more than one trillion dollars, Reuters and AP report."
+    },
+    {
+      "type": "stat",
+      "number": "$50bn",
+      "label": "given to charity, at least",
+      "text": "He pledged *nearly all* his wealth",
+      "vo": "Buffett gave away more than fifty billion dollars in company shares, much of it to the Gates Foundation. He pledged to give away nearly all of his fortune, and his three children will decide where the rest goes."
+    },
+    {
+      "type": "quote",
+      "quote": "History will record Warren as the greatest investor of all time.",
+      "who": "Greg Abel",
+      "role": "CEO, Berkshire Hathaway",
+      "vo": "Greg Abel took over as chief executive in January, and Buffett stepped down as chairman in September. Berkshire says it will honour his life at its next annual meeting."
+    }
+  ],
+  "title": "Warren Buffett, the 'Oracle of Omaha', dies at 96",
+  "caption": "Warren Buffett, who built Berkshire Hathaway from a struggling textile maker into a company worth more than $1 trillion, has died at 96, the company says. He gave away more than $50 billion and pledged nearly all of his fortune to charity. Greg Abel has led Berkshire as CEO since January.",
+  "hashtags": [
+    "economy",
+    "news",
+    "dailynews",
+    "warrenbuffett",
+    "berkshirehathaway"
+  ]
+}
