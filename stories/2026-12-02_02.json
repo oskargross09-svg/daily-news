@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-02",
+  "edition": "evening",
+  "category": "world",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {
+    "Taybeh": "Tie-bay"
+  },
+  "headline": {
+    "text": "Israel tears down six West Bank settler outposts",
+    "context": "It follows settler arson attacks on two churches.",
+    "vo": "Israel's military says it has torn down six settler outposts in the occupied West Bank. It is a rare crackdown, one day after settlers set fire to churches."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Palestine"
+      ],
+      "bbox": [
+        34.85,
+        31.6,
+        35.65,
+        32.25
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lat": 31.7683,
+          "lon": 35.2137
+        },
+        {
+          "name": "Aboud",
+          "lat": 32.0253,
+          "lon": 35.0672
+        },
+        {
+          "name": "Taybeh",
+          "lat": 31.9547,
+          "lon": 35.2995,
+          "main": true
+        }
+      ],
+      "text": "Settlers attacked *two churches* and a monastery",
+      "vo": "On Tuesday, settlers set fire to a church in Taybeh, the last fully Christian village in the West Bank. They also tried to burn a church in Aboud and vandalised a monastery.",
+      "max_scale": 60000
+    },
+    {
+      "type": "stat",
+      "number": "13",
+      "label": "settlers arrested, Israel's military says",
+      "text": "Six vehicles were *seized* near Ramallah",
+      "vo": "The military says it also arrested thirteen settlers near Ramallah and seized six vehicles. Reuters could not independently confirm the demolitions. An Israeli rights group recorded more than twelve hundred cases of settler violence in the last two months."
+    },
+    {
+      "type": "quote",
+      "quote": "The target of desecration and racist and anti-Christian attacks",
+      "who": "Pope Leo XIV",
+      "role": "On the West Bank church sites",
+      "vo": "Pope Leo condemned the attacks on Wednesday. The US ambassador to Israel, Mike Huckabee, demanded arrests, and Israeli leaders across parties condemned the arson."
+    }
+  ],
+  "title": "Israel tears down six settler outposts after West Bank church attacks",
+  "caption": "Israel's military says it demolished six settler outposts near Ramallah and arrested 13 settlers, a rare crackdown after settlers set fire to churches in Taybeh and Aboud. Pope Leo XIV condemned the attacks as racist and anti-Christian. Settler violence against Palestinians has been rising, rights groups say.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "westbank",
+    "israel"
+  ]
+}
