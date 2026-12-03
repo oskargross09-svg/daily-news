@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-03",
+  "edition": "evening",
+  "category": "climate",
+  "source": "Reuters, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Guterres": "Goo-teh-resh"
+  },
+  "headline": {
+    "text": "UN says El Niño is the strongest on record",
+    "context": "It is expected to last into 2027.",
+    "vo": "The UN weather agency says this year's El Niño is the strongest since records began in 1950. It should last into 2027."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Peru",
+        "Ecuador",
+        "Colombia"
+      ],
+      "bbox": [
+        -125,
+        -25,
+        -35,
+        15
+      ],
+      "places": [
+        {
+          "name": "Pacific",
+          "lat": 0.0,
+          "lon": -115.0,
+          "main": true
+        },
+        {
+          "name": "Lima",
+          "lat": -12.0464,
+          "lon": -77.0428
+        },
+        {
+          "name": "Quito",
+          "lat": -0.1807,
+          "lon": -78.4678
+        }
+      ],
+      "text": [
+        "Pacific forecast *3.6°C* warmer than normal",
+        "Floods in *Peru and Ecuador*"
+      ],
+      "vo": "Sea temperatures in the central and eastern Pacific are forecast to average three point six degrees above normal from December to February. Peru and Ecuador have declared flood emergencies, and Colombia faces water shortages."
+    },
+    {
+      "type": "stat",
+      "number": "49M",
+      "label": "more people could face acute hunger by the end of 2027, UN agencies say",
+      "text": "El Niño *worsens* climate impacts",
+      "vo": "UN agencies say up to forty-nine million more people could face acute food insecurity by the end of 2027. UN chief António Guterres says El Niño is making climate change impacts worse."
+    },
+    {
+      "type": "timeline",
+      "title": "How long it will last",
+      "items": [
+        {
+          "when": "Dec–Jan",
+          "what": "Expected peak"
+        },
+        {
+          "when": "March",
+          "what": "Near 100% chance it lasts"
+        },
+        {
+          "when": "May",
+          "what": "80% chance it lasts"
+        }
+      ],
+      "note": "Effects continue after the peak, WMO says",
+      "vo": "The WMO expects El Niño to peak in December and January. It sees a near one hundred percent chance that it lasts through March. For May, the chance is eighty percent."
+    }
+  ],
+  "title": "UN says this year's El Niño is the strongest on record and will last into 2027",
+  "caption": "The World Meteorological Organization says the current El Niño is the strongest since records began in 1950 and will peak in December and January before lasting into 2027. Floods, droughts and water shortages are already hitting South America, and UN agencies say up to 49 million more people could face acute food insecurity by the end of 2027. The WMO says the effects will continue after the peak.",
+  "hashtags": [
+    "climate",
+    "news",
+    "dailynews",
+    "elnino",
+    "weather"
+  ]
+}
