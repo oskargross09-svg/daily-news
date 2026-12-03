@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-03",
+  "edition": "morning",
+  "category": "world",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {
+    "Kyiv": "Keev"
+  },
+  "headline": {
+    "text": "Russian strikes kill at least 17 across Ukraine",
+    "context": "The German embassy in Kyiv was damaged.",
+    "vo": "Russian drone and missile attacks killed at least seventeen people across Ukraine on Wednesday, Ukrainian officials say. In Kyiv, the German embassy and the national opera house were damaged."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Ukraine"
+      ],
+      "bbox": [
+        22,
+        44,
+        41,
+        53
+      ],
+      "places": [
+        {
+          "name": "Kyiv",
+          "lat": 50.4501,
+          "lon": 30.5234,
+          "main": true
+        },
+        {
+          "name": "Kharkiv",
+          "lat": 49.9935,
+          "lon": 36.2304
+        }
+      ],
+      "text": "Drones hit central Kyiv near the *opera house*",
+      "vo": "Drones struck Kyiv throughout the day. Officials say at least eight people died in the capital. A blast across from the German embassy set parked cars on fire and broke windows."
+    },
+    {
+      "type": "stat",
+      "number": "6",
+      "label": "killed at Kharkiv bus station, officials say",
+      "text": "A missile hit as people *waited for buses*",
+      "vo": "In Kharkiv, a missile struck the main bus station in the morning, as people waited to travel. Six people were killed and at least twelve wounded. Dozens of buses and cars were burned or damaged."
+    },
+    {
+      "type": "quote",
+      "quote": "This man doesn't want to negotiate. He wants to keep bombing.",
+      "who": "Johann Wadephul",
+      "role": "German foreign minister, on Vladimir Putin",
+      "vo": "Germany's foreign minister said the attacks show that Vladimir Putin is not serious about peace talks. Russia denies targeting civilians or diplomatic missions."
+    }
+  ],
+  "title": "Russian strikes kill at least 17 across Ukraine, German embassy in Kyiv damaged",
+  "caption": "Russian drone and missile attacks killed at least 17 people across Ukraine on Wednesday, Ukrainian officials say, including six at a bus station in Kharkiv. In Kyiv, the German embassy and the national opera house were damaged. Germany's foreign minister said Putin does not want to negotiate; Russia denies targeting civilians.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "ukraine",
+    "kyiv"
+  ]
+}
