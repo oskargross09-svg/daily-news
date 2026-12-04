@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-04",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "Five killed at Russian nuclear weapons centre",
+    "context": "Officials say there is no risk to the public.",
+    "vo": "Five workers have been killed at Russia's main nuclear weapons research centre in Sarov, Russian emergency officials say. A fire broke out at a site with non-nuclear production facilities."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Russia"
+      ],
+      "bbox": [
+        32,
+        52.5,
+        51,
+        58
+      ],
+      "places": [
+        {
+          "name": "Moscow",
+          "lat": 55.7558,
+          "lon": 37.6173
+        },
+        {
+          "name": "Nizhny Novgorod",
+          "lat": 56.3269,
+          "lon": 44.0059
+        },
+        {
+          "name": "Sarov",
+          "lat": 54.923,
+          "lon": 43.3448,
+          "main": true
+        }
+      ],
+      "text": "A *closed city* east of Moscow",
+      "vo": "Sarov is a closed city, once known as Arzamas-16. Its research centre, run by the state company Rosatom, developed the first Soviet atomic bomb, tested in 1949."
+    },
+    {
+      "type": "stat",
+      "number": "5",
+      "label": "employees killed, Russia's emergency ministry says",
+      "text": "Radiation at *normal levels*, officials say",
+      "vo": "Officials say the fire was put out and there is no threat to people or the environment. They say radiation is normal, and nuclear material was not at risk."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Cause *not yet known*",
+        "Kremlin says situation *under control*"
+      ],
+      "vo": "The cause is still being established. The Kremlin says the situation is under control. Ukraine's president said his forces hit military-industrial sites in the same region overnight, but did not mention Sarov."
+    }
+  ],
+  "title": "Five killed in incident at Russia's main nuclear weapons research centre in Sarov",
+  "caption": "Five employees were killed and a fire broke out at Russia's main nuclear weapons research centre in Sarov, Russian officials say. They say radiation levels are normal and there is no threat to the public or the environment. The cause is still being established.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "russia",
+    "sarov"
+  ]
+}
