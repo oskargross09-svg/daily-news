@@ -1,0 +1,40 @@
+{
+ "job": "videos/2026-12-04_02.json",
+ "run": "20261204T135113",
+ "url": "https://raw.githubusercontent.com/oskargross09-svg/daily-news/media/videos/2026-12-04_02.mp4",
+ "draft": false,
+ "ok": true,
+ "results": {
+  "tiktok": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b12c56060279ccfc2a3fd82",
+      "status": "scheduled",
+      "dueAt": "2026-12-04T18:00:00.000Z"
+     }
+    }
+   }
+  },
+  "instagram": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b12c561b8335b08b4064ba1",
+      "status": "scheduled",
+      "dueAt": "2026-12-04T18:00:00.000Z"
+     }
+    }
+   }
+  },
+  "youtube": {
+   "ok": true,
+   "id": "2jIBRDeS3eM",
+   "url": "https://youtu.be/2jIBRDeS3eM",
+   "requested_privacy": "private",
+   "publishAt": "2026-12-04T18:00:00.000Z",
+   "reported_privacy": "private"
+  }
+ }
+}
+rc=0
