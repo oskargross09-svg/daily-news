@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "edition": "morning",
+  "category": "tech",
+  "source": "Reuters, Al Jazeera",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "Tech giants back US call to upgrade encryption",
+    "context": "Bitcoin fell to its lowest level in two years.",
+    "vo": "Eight of the biggest US tech companies are backing a government call to switch quickly to new, quantum-resistant encryption. Bitcoin fell to its lowest level in two years."
+  },
+  "beats": [
+    {
+      "type": "statement",
+      "text": [
+        "US agencies cite *AI discoveries*",
+        "Eight tech firms urge a *faster switch*"
+      ],
+      "vo": "On Wednesday, the NSA and two other US agencies said AI companies had disclosed discoveries affecting some encryption used today. Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare and Oracle then urged a move to new standards."
+    },
+    {
+      "type": "stat",
+      "number": "13.7%",
+      "label": "bitcoin's fall on Thursday, to about $51,500, Reuters says",
+      "text": "Lowest level in *two years*",
+      "vo": "By Thursday afternoon, bitcoin was down thirteen point seven percent, at about fifty-one thousand five hundred dollars, Reuters reports. Crypto wallets use older encryption that a powerful quantum computer could, in theory, break."
+    },
+    {
+      "type": "quote",
+      "quote": "do not present an immediate and widespread threat",
+      "who": "NSA, CISA and ONCD",
+      "role": "Joint statement by US agencies",
+      "vo": "The agencies say there is no immediate and widespread threat. They have not said which companies made the discoveries, or what they found."
+    }
+  ],
+  "title": "Tech giants back US call to switch to quantum-resistant encryption as bitcoin slides",
+  "caption": "US security agencies say AI companies have disclosed discoveries that affect some encryption in use today, and eight major tech firms, including Apple, Google and Microsoft, urged a fast move to new post-quantum standards. Bitcoin fell to its lowest level in two years on Thursday. The agencies say there is no immediate and widespread threat, but they want systems upgraded quickly.",
+  "hashtags": [
+    "tech",
+    "news",
+    "dailynews",
+    "encryption",
+    "bitcoin"
+  ]
+}
