@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-05",
+  "edition": "evening",
+  "category": "world",
+  "source": "CCTV, AFP",
+  "voice": "af_heart",
+  "say": {"Fuding": "Fooding", "Jikeng": "Jeekung"},
+  "headline": {
+    "text": "Truck fire in Chinese tunnel kills 26",
+    "context": "Most of the victims were on a bus behind the truck.",
+    "vo": "A truck fire in a highway tunnel in eastern China has killed twenty-six people, Chinese state media say."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["China"],
+      "bbox": [117.6, 25.2, 122.4, 28.6],
+      "places": [
+        {"name": "Fuzhou", "lat": 26.0745, "lon": 119.2965},
+        {"name": "Fuding", "lat": 27.3245, "lon": 120.2165, "main": true}
+      ],
+      "labels": [
+        {"name": "East China Sea", "lat": 26.75, "lon": 121.6}
+      ],
+      "text": "Fire in the *Jikeng* tunnel, Fujian province",
+      "vo": "It happened late on Friday in the Jikeng tunnel near Fuding, in Fujian province. The tunnel is on a major expressway in the south-east of the country."
+    },
+    {
+      "type": "timeline",
+      "title": "How it happened",
+      "items": [
+        {"when": "23:50", "what": "Truck tyres catch fire"},
+        {"when": "Then", "what": "Plastic cargo starts burning"},
+        {"when": "Saturday", "what": "Fire put out after hours"}
+      ],
+      "vo": "Shortly before midnight, the truck's tyres caught fire about six hundred metres from the tunnel exit. The flames spread to its cargo of plastic goods and filled the tunnel with thick smoke. Firefighters put the fire out several hours later."
+    },
+    {
+      "type": "stat",
+      "number": "26",
+      "label": "people killed, Chinese state media say",
+      "text": ["*10 people* are in hospital", "Both drivers in *police custody*"],
+      "vo": "Most of the dead were passengers on a bus travelling behind the truck. Ten more people are in hospital, mostly from smoke. Both drivers survived and are in police custody. China's State Council will oversee the investigation."
+    }
+  ],
+  "title": "Truck fire in a highway tunnel in eastern China kills 26 people",
+  "caption": "A truck fire in the Jikeng tunnel in China's Fujian province killed 26 people late on Friday, Chinese state media say. Most of the victims were on a bus behind the truck, and ten more people are in hospital. China's State Council will oversee the investigation into the cause.",
+  "hashtags": ["world", "news", "dailynews", "china", "tunnelfire"]
+}
