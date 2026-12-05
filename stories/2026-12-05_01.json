@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-05",
+  "edition": "morning",
+  "category": "world",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "US fighter jet goes down near Strait of Hormuz",
+    "context": "Trump says the pilot is in good shape.",
+    "vo": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday. President Trump says the pilot was rescued and is in good shape."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Iran",
+        "Oman",
+        "United Arab Emirates"
+      ],
+      "bbox": [
+        51.5,
+        23.5,
+        60.5,
+        29.0
+      ],
+      "places": [
+        {
+          "name": "Bandar Abbas",
+          "lat": 27.1832,
+          "lon": 56.2666
+        },
+        {
+          "name": "Strait of Hormuz",
+          "lat": 26.5667,
+          "lon": 56.25,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Persian Gulf",
+          "lat": 26.0,
+          "lon": 52.6
+        },
+        {
+          "name": "Gulf of Oman",
+          "lat": 24.6,
+          "lon": 58.6
+        }
+      ],
+      "text": "Pilot picked up with help of a *drone boat*",
+      "vo": "The jet was flying a mission near the strait, a key route for the world's oil. A US official says a drone boat helped rescue the pilot from the water. The exact location has not been released."
+    },
+    {
+      "type": "quote",
+      "quote": "It could have been hit, or it could have been some kind of a problem with the plane itself.",
+      "who": "Donald Trump",
+      "role": "US president",
+      "vo": "The cause is not yet known. Trump said the jet may have been hit, or may have had a technical problem. A US investigation is under way."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Some officials *suspect* a missile",
+        "No claim from Iran *so far*"
+      ],
+      "vo": "Some US officials told American media they believe a surface-to-air missile shot the jet down. This has not been confirmed. Iran has not claimed responsibility. In April, Iranian forces shot down a US F-15 over Iran."
+    }
+  ],
+  "title": "US F-16 fighter jet goes down near the Strait of Hormuz, pilot rescued",
+  "caption": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday, and President Trump says the pilot was rescued and is in good shape. The cause is under investigation. Some US officials suspect a surface-to-air missile, but this has not been confirmed.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "hormuz",
+    "iran"
+  ]
+}
