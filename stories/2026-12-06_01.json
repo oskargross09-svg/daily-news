@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-06",
+  "edition": "morning",
+  "category": "world",
+  "source": "Reuters, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Houthis": "Hoothees",
+    "Houthi": "Hoothee",
+    "Riyadh": "Reeyad"
+  },
+  "headline": {
+    "text": "Houthis threaten Riyadh as fighting with Saudis grows",
+    "context": "Houthi media report Saudi strikes on Sanaa.",
+    "vo": "Yemen's Houthis have threatened to strike targets in the Saudi capital, Riyadh, as fighting with a Saudi-led coalition grows."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Yemen",
+        "Saudi Arabia"
+      ],
+      "bbox": [
+        36.5,
+        12.0,
+        52.0,
+        27.0
+      ],
+      "places": [
+        {
+          "name": "Riyadh",
+          "lat": 24.7136,
+          "lon": 46.6753
+        },
+        {
+          "name": "Farasan Islands",
+          "lat": 16.7,
+          "lon": 42.12
+        },
+        {
+          "name": "Sanaa",
+          "lat": 15.3694,
+          "lon": 44.191,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Red Sea",
+          "lat": 20.3,
+          "lon": 38.9
+        }
+      ],
+      "text": "Strikes reported on a fuel depot near *Sanaa*",
+      "vo": "On Saturday, a Houthi missile hit a pier on Saudi Arabia's Farasan Islands, causing limited damage, the coalition says. The coalition then told civilians to leave a fuel depot near Sanaa. Houthi media say Saudi strikes hit it."
+    },
+    {
+      "type": "quote",
+      "quote": "a theatre for our military operations",
+      "who": "Yahya Saree",
+      "role": "Houthi military spokesman, on Saudi airspace",
+      "vo": "A Houthi military spokesman warned airlines that Saudi airspace would become a theatre for military operations in the coming hours. He also threatened a landmark tower and an Aramco office in Riyadh."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Drone heading for *Riyadh* shot down, Saudis say",
+        "A *2022 truce* has broken down"
+      ],
+      "vo": "On Sunday, the coalition said it destroyed a Houthi drone heading for Riyadh. The fighting has broken a UN-brokered truce from 2022, and is linked to the US war with Iran, which backs the Houthis."
+    }
+  ],
+  "title": "Yemen's Houthis threaten Riyadh as fighting with Saudi-led coalition escalates",
+  "caption": "Yemen's Houthis have threatened to strike targets in Riyadh and warned airlines that Saudi airspace is unsafe, after the Saudi-led coalition promised a decisive response to Houthi attacks. Houthi media report Saudi strikes on a fuel depot near Sanaa. The fighting has broken a 2022 truce and is linked to the wider US-Iran war.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "yemen",
+    "saudiarabia"
+  ]
+}
