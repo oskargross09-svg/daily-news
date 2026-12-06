@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-06",
+  "edition": "evening",
+  "category": "world",
+  "source": "Reuters, Al Jazeera",
+  "voice": "af_heart",
+  "say": {
+    "Nafez": "Nahfez",
+    "Sabih": "Sa-beeh"
+  },
+  "headline": {
+    "text": "Israel says it killed Hamas military chief in Gaza",
+    "context": "A Hamas official confirmed the death of Nafez Sabih.",
+    "vo": "Israel says it has killed the head of Hamas's armed wing, Nafez Sabih, in Gaza. A Hamas official has confirmed his death."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Palestine",
+        "Israel"
+      ],
+      "bbox": [
+        33.7,
+        31.1,
+        35.3,
+        32.3
+      ],
+      "places": [
+        {
+          "name": "Tel Aviv",
+          "lat": 32.0853,
+          "lon": 34.7818
+        },
+        {
+          "name": "Gaza City",
+          "lat": 31.5017,
+          "lon": 34.4668,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Mediterranean Sea",
+          "lat": 31.75,
+          "lon": 33.95
+        }
+      ],
+      "text": "Overnight strike hit an apartment building in *Gaza City*",
+      "vo": "The Israeli military says an overnight air strike hit an apartment building in Gaza City. Local medics say at least four people were killed, including a child.",
+      "max_scale": 30000
+    },
+    {
+      "type": "stat",
+      "number": "5th",
+      "label": "head of Hamas's armed wing killed by Israel since October 2023",
+      "text": "Israel vows to *settle accounts* with all Hamas leaders",
+      "vo": "Sabih is the fifth head of the armed wing that Israel has killed since the war began in October 2023. In a joint statement, Prime Minister Netanyahu and Defence Minister Katz vowed to settle accounts with every Hamas leader."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "A ceasefire began in *October 2025*",
+        "Both sides accuse each other of *violations*"
+      ],
+      "vo": "The strike comes despite a US-brokered ceasefire agreed in October 2025. Israel has carried out near-daily strikes since then, and both sides accuse each other of breaking the truce."
+    }
+  ],
+  "title": "Israel says it killed Hamas military chief Nafez Sabih in Gaza City strike",
+  "caption": "Israel says an overnight air strike on an apartment building in Gaza City killed Nafez Sabih, the head of Hamas's armed wing, and a Hamas official has confirmed his death. Local medics say at least four people were killed. He is the fifth leader of the armed wing Israel has killed since October 2023, despite a ceasefire in place since October 2025.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "gaza",
+    "israel"
+  ]
+}
