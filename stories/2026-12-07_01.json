@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-07",
+  "edition": "morning",
+  "category": "politics",
+  "source": "Al Jazeera, Times of Israel",
+  "voice": "af_heart",
+  "say": {
+    "Likud": "Leekood"
+  },
+  "headline": {
+    "text": "Eisenkot says he has formed a new Israeli government",
+    "context": "A vote in parliament could end Netanyahu's rule.",
+    "vo": "Israel's opposition leader Gadi Eisenkot says he has formed a new government. If parliament approves it, Benjamin Netanyahu would lose power."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Israel"
+      ],
+      "bbox": [
+        33.6,
+        29.4,
+        36.4,
+        33.4
+      ],
+      "places": [
+        {
+          "name": "Tel Aviv",
+          "lat": 32.0853,
+          "lon": 34.7818
+        },
+        {
+          "name": "Jerusalem",
+          "lat": 31.7683,
+          "lon": 35.2137,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Mediterranean Sea",
+          "lat": 32.8,
+          "lon": 33.4
+        }
+      ],
+      "text": "Eisenkot told President *Herzog* before his deadline",
+      "vo": "Late on Sunday, hours before his deadline, Eisenkot told President Isaac Herzog he would present an emergency government to parliament. Talks with the ultra-Orthodox party United Torah Judaism are still open."
+    },
+    {
+      "type": "quote",
+      "quote": "The time has come to hit the emergency brake.",
+      "who": "Gadi Eisenkot",
+      "role": "Israeli opposition leader",
+      "vo": "Eisenkot said his hand remains outstretched to all parties, including Netanyahu's Likud. Finance Minister Bezalel Smotrich criticised the plan as a minority government."
+    },
+    {
+      "type": "timeline",
+      "title": "What happens next",
+      "items": [
+        {
+          "when": "27 Oct",
+          "what": "Election, no clear majority"
+        },
+        {
+          "when": "6 Dec",
+          "what": "Coalition announced"
+        },
+        {
+          "when": "7 days",
+          "what": "Confidence vote in parliament"
+        }
+      ],
+      "vo": "The October election left neither camp with a clear majority. On Sunday, Eisenkot announced his coalition. Parliament must now hold a confidence vote within a week, and Netanyahu stays prime minister until a new government is approved."
+    }
+  ],
+  "title": "Gadi Eisenkot says he has formed a government that could end Netanyahu's rule",
+  "caption": "Israeli opposition leader Gadi Eisenkot told President Isaac Herzog on Sunday that he will present an emergency government to parliament, hours before his deadline. Talks with United Torah Judaism are not concluded. Parliament must hold a confidence vote within a week; Benjamin Netanyahu remains prime minister until a new government is approved.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "israel",
+    "netanyahu"
+  ]
+}
