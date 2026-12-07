@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-07",
+  "edition": "evening",
+  "category": "tech",
+  "source": "Reuters, Al Jazeera",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "Cyberattack halts LG battery factories worldwide",
+    "context": "LG Energy Solution supplies Tesla and GM.",
+    "vo": "A cyberattack has forced South Korea's LG Energy Solution to stop production at its battery factories around the world. The company supplies Tesla, General Motors and Hyundai."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["South Korea"],
+      "bbox": [124.6, 33.9, 130.2, 38.8],
+      "places": [
+        {"name": "Seoul", "lat": 37.5665, "lon": 126.978},
+        {"name": "Ochang", "lat": 36.717, "lon": 127.43, "main": true}
+      ],
+      "labels": [
+        {"name": "Yellow Sea", "lat": 36.2, "lon": 125.4}
+      ],
+      "text": "Attack detected early on *Sunday*",
+      "vo": "The company says it detected an attack on its computer systems early on Sunday and shut down its networks to stop it spreading. Plants in South Korea, the United States, China and Poland were among those halted."
+    },
+    {
+      "type": "stat",
+      "number": "15",
+      "label": "factories halted worldwide, the company says",
+      "text": "*Seven* restarted on Monday after checks",
+      "vo": "All fifteen of its factories stopped. By Monday afternoon Korean time, seven had restarted after safety checks. The others will restart in phases, and no date has been set for full production."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "The attacker has *not been named*",
+        "The company says it is assessing the *cost*"
+      ],
+      "vo": "The company has not said who is behind the attack, and has reported it to the authorities. It says it is still assessing the financial impact. It is the latest in a series of cyberattacks on South Korean companies this year."
+    }
+  ],
+  "title": "Cyberattack halts LG Energy Solution battery factories worldwide",
+  "caption": "South Korea's LG Energy Solution, which supplies batteries to Tesla, General Motors and Hyundai, halted production at all 15 of its factories after detecting a cyberattack early on Sunday. Seven plants restarted on Monday after safety checks; the rest will follow in phases. The attacker has not been named, and the company says it is still assessing the financial impact.",
+  "hashtags": ["tech", "news", "dailynews", "cybersecurity", "southkorea"]
+}
