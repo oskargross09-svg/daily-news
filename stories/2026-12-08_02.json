@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-08",
+  "edition": "evening",
+  "category": "politics",
+  "source": "Reuters, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Siegmund": "Zeegmoond",
+    "AfD": "A-F-D",
+    "Magdeburg": "Magduh-burg"
+  },
+  "headline": {
+    "text": "Far-right AfD to lead a German state for first time",
+    "context": "First far-right state leader since World War Two.",
+    "vo": "For the first time since the Second World War, a far-right party will lead a German state. Lawmakers in Saxony-Anhalt have elected Ulrich Siegmund of the AfD as the state's premier."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Germany"
+      ],
+      "places": [
+        {
+          "name": "Magdeburg",
+          "lat": 52.1205,
+          "lon": 11.6276,
+          "main": true
+        }
+      ],
+      "text": "Saxony-Anhalt has about *2 million* people",
+      "vo": "Saxony-Anhalt is in eastern Germany and is home to about two million people. The vote took place in the state parliament in Magdeburg.",
+      "bbox": [
+        4.5,
+        46.8,
+        16.5,
+        56.0
+      ]
+    },
+    {
+      "type": "stat",
+      "number": "44",
+      "label": "votes for Siegmund in the second round, two more than needed",
+      "text": "The AfD holds *39 of 83* seats",
+      "vo": "Siegmund fell one vote short in the first round. In the second, he won forty-four votes, two more than he needed. His party has thirty-nine seats, so at least five lawmakers from other parties backed him in the secret ballot."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "State intelligence calls the local AfD *extremist*",
+        "*Thousands* protest outside parliament"
+      ],
+      "vo": "The state's intelligence agency classifies the local AfD as right-wing extremist, a label Siegmund rejects. He has promised to deport failed asylum seekers. Thousands of people protested outside the parliament."
+    }
+  ],
+  "title": "Far-right AfD elected to lead a German state for the first time since World War Two",
+  "caption": "Lawmakers in Saxony-Anhalt have elected Ulrich Siegmund of the AfD as state premier, the first time a far-right party has led a German state since World War Two. He won 44 votes in a second round, more than the AfD's 39 seats, so some lawmakers from other parties backed him in the secret ballot. The state's intelligence agency classifies the local AfD as right-wing extremist, which the party rejects, and thousands protested in Magdeburg.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "germany",
+    "afd"
+  ]
+}
