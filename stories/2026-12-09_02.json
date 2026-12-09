@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-09",
+  "edition": "evening",
+  "category": "world",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {
+    "Putin": "Pootin",
+    "Gerasimov": "Gherra-seemoff",
+    "Valery": "Valeree",
+    "Orikhiv": "Oreekheev",
+    "Zaporizhzhia": "Zaporeezhia"
+  },
+  "headline": {
+    "text": "Putin vows to take all of two Ukrainian regions",
+    "context": "Russia's claims could not be independently verified.",
+    "vo": "Russian President Vladimir Putin says his forces will take all of Ukraine's Donetsk and Zaporizhzhia regions. Russia claimed to annex both in 2022, but has never fully controlled either."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Ukraine"
+      ],
+      "bbox": [
+        34.2,
+        46.8,
+        38.6,
+        48.6
+      ],
+      "places": [
+        {
+          "name": "Zaporizhzhia",
+          "lat": 47.8388,
+          "lon": 35.1396
+        },
+        {
+          "name": "Orikhiv",
+          "lat": 47.5676,
+          "lon": 35.7856,
+          "main": true
+        },
+        {
+          "name": "Donetsk",
+          "lat": 48.0159,
+          "lon": 37.8028
+        }
+      ],
+      "text": [
+        "Russia says it has taken *Orikhiv*",
+        "Troops near *Zaporizhzhia* city, Russia says"
+      ],
+      "vo": "In a televised meeting, Russia's top general, Valery Gerasimov, told Putin that his troops had taken the town of Orikhiv. He said they were close to the city of Zaporizhzhia, and expected to reach its suburbs this month.",
+      "max_scale": 16000
+    },
+    {
+      "type": "stat",
+      "number": "15%",
+      "label": "of Zaporizhzhia region still held by Ukraine, Putin says",
+      "text": "Claims *could not be verified* independently",
+      "vo": "Putin said Ukraine now holds only fifteen percent of Zaporizhzhia region, and eight percent of Donetsk. Reuters and AP could not verify these claims. Western officials say Moscow often exaggerates its gains."
+    },
+    {
+      "type": "statement",
+      "text": "US-brokered peace talks have *stalled*",
+      "vo": "The future of Donetsk is central to US-brokered peace talks, which have stalled. Russia says there is no understanding on when they will resume."
+    }
+  ],
+  "title": "Putin vows to take all of Ukraine's Donetsk and Zaporizhzhia regions",
+  "caption": "Vladimir Putin says Russian forces will take all of Ukraine's Donetsk and Zaporizhzhia regions, after his top general claimed the capture of the town of Orikhiv. The claims could not be independently verified, and Western officials say Moscow often exaggerates its gains. US-brokered peace talks have stalled, with no date set for them to resume.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "ukraine",
+    "russia"
+  ]
+}
