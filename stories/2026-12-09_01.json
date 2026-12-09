@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-09",
+  "edition": "morning",
+  "category": "world",
+  "source": "AFP, Reuters",
+  "voice": "af_heart",
+  "say": {
+    "Houthis": "Hoothees",
+    "Houthi": "Hoothee",
+    "Riyadh": "Reeyad",
+    "Alwaleed": "Al-wa-leed",
+    "Talal": "Tah-lahl",
+    "Faisaliah": "Fysa-leeah"
+  },
+  "headline": {
+    "text": "Houthi strike hits Riyadh's Kingdom Tower",
+    "context": "At least 13 people were injured, Saudi officials say.",
+    "vo": "A Houthi strike has hit the Kingdom Tower, one of the best-known skyscrapers in the Saudi capital, Riyadh. Saudi officials say at least thirteen people were injured."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Saudi Arabia", "Yemen"],
+      "bbox": [36.5, 12.0, 54.0, 28.0],
+      "places": [
+        {"name": "Kingdom Tower", "lat": 24.7114, "lon": 46.6744, "main": true},
+        {"name": "Sanaa", "lat": 15.3694, "lon": 44.191}
+      ],
+      "labels": [
+        {"name": "Red Sea", "lat": 20.3, "lon": 38.9}
+      ],
+      "text": [
+        "Kingdom Tower has *99 storeys*",
+        "*Second* Riyadh tower hit this week"
+      ],
+      "vo": "The ninety-nine-storey tower in central Riyadh holds offices, shops, flats and a hotel. Yemen's Houthis, who are fighting a Saudi-led coalition, had warned they would strike it. It is the second Riyadh tower hit this week, after Al Faisaliah."
+    },
+    {
+      "type": "stat",
+      "number": "13",
+      "label": "people injured, Saudi Civil Defence says",
+      "text": "*Seven* Saudis and six foreign nationals",
+      "vo": "Saudi Civil Defence says seven Saudi citizens and six foreign nationals were hurt. The coalition says air defences destroyed two missiles, and that a tower was damaged."
+    },
+    {
+      "type": "timeline",
+      "title": "How it happened",
+      "items": [
+        {"when": "Tuesday", "what": "Houthis tell people to leave"},
+        {"when": "Wednesday", "what": "Strike damages the tower"},
+        {"when": "Next", "what": "Owner orders repairs"}
+      ],
+      "vo": "On Tuesday, a Houthi spokesman told people to leave the tower, calling it a legitimate target. Early on Wednesday, the strike hit and damaged the building. Its owner, Prince Alwaleed bin Talal, says repairs will begin straight away."
+    }
+  ],
+  "title": "Houthi strike hits Riyadh's Kingdom Tower, injuring 13, Saudi officials say",
+  "caption": "A Houthi strike hit the Kingdom Tower in Riyadh early on Wednesday, injuring at least 13 people, seven Saudis and six foreign nationals, according to Saudi Civil Defence. The Houthis had warned people to leave the tower, the second Riyadh skyscraper hit this week. The tower's owner says repairs will begin straight away as fighting between the Houthis and a Saudi-led coalition continues.",
+  "hashtags": ["world", "news", "dailynews", "saudiarabia", "houthis"]
+}
