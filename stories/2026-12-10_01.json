@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "edition": "morning",
+  "category": "economy",
+  "source": "AP, CBS News",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "US Federal Reserve raises interest rates again",
+    "context": "Key rate rises to 4–4.25%, despite pressure from Trump.",
+    "vo": "The US Federal Reserve has raised its key interest rate by a quarter point, to between four and four and a quarter percent. The decision was unanimous."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "4.25%",
+      "label": "top of the Fed's new key rate range, up a quarter point",
+      "text": "Inflation *remains elevated*, the Fed says",
+      "vo": "Fed officials say inflation remains elevated, well above their two percent target. Higher rates are meant to slow price rises, but they also make mortgages and car loans more expensive."
+    },
+    {
+      "type": "timeline",
+      "title": "The Fed's rate moves",
+      "items": [
+        {"when": "September", "what": "First hike since 2023"},
+        {"when": "October", "what": "Rates held steady"},
+        {"when": "December 9", "what": "Second hike, to 4–4.25%"},
+        {"when": "2027", "what": "Two more hikes expected"}
+      ],
+      "vo": "In September, the Fed raised rates for the first time since 2023. In October, it held them steady. On Wednesday, it raised them again. Most officials now expect at least two more hikes next year."
+    },
+    {
+      "type": "statement",
+      "text": "The move defies *pressure* from Trump",
+      "vo": "The decision goes against President Donald Trump, who wants the Fed to cut rates. Over the weekend, his team wrote to Fed officials, saying rates are too high."
+    }
+  ],
+  "title": "US Federal Reserve raises interest rates again, despite pressure from Trump",
+  "caption": "The US Federal Reserve raised its key interest rate by a quarter point to a range of 4% to 4.25%, its second hike this year, saying inflation remains elevated. Higher rates can make mortgages and other loans more expensive. Most Fed officials expect at least two more hikes in 2027, despite President Trump's push for cuts.",
+  "hashtags": ["economy", "news", "dailynews", "federalreserve", "interestrates"]
+}
