@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "edition": "evening",
+  "category": "world",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {
+    "Navi": "Nahvee"
+  },
+  "headline": {
+    "text": "Navi Pillay receives the Nobel Peace Prize",
+    "context": "The South African judge was honoured in Oslo.",
+    "vo": "South African judge Navi Pillay has received the Nobel Peace Prize at a ceremony in Oslo. The committee honoured her for her work on international law."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "85",
+      "label": "Pillay's age – she is a former UN human rights chief",
+      "text": "She defended *Nelson Mandela* under apartheid",
+      "vo": "Pillay is eighty-five. Under apartheid, she represented Nelson Mandela and other prisoners. She became the first non-white woman on South Africa's High Court, and later the UN's human rights chief."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Her UN inquiry accused Israel of *genocide*",
+        "Israel denies it and *stayed away*"
+      ],
+      "vo": "Pillay led a UN-backed inquiry that concluded Israel committed genocide in Gaza. Israel strongly denies this, and its embassy did not attend the ceremony. US President Donald Trump has also criticised the choice."
+    },
+    {
+      "type": "quote",
+      "quote": "The International Criminal Court is not going to go away. It's going to stay.",
+      "who": "Navi Pillay",
+      "role": "Nobel Peace Prize laureate",
+      "vo": "Pillay once served as a judge at the International Criminal Court, which now faces US sanctions. Speaking on Wednesday, she said the court is not going away."
+    }
+  ],
+  "title": "Navi Pillay receives the Nobel Peace Prize in Oslo",
+  "caption": "South African judge Navi Pillay, 85, received the Nobel Peace Prize in Oslo for her work on international law. She once defended Nelson Mandela and later led the UN's human rights office. Her selection has been criticised by Israel and US President Donald Trump, after an inquiry she chaired accused Israel of genocide in Gaza, which Israel denies.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "nobelpeaceprize",
+    "navipillay"
+  ]
+}
