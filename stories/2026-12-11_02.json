@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "edition": "evening",
+  "category": "world",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {"Kyiv": "Keev"},
+  "headline": {
+    "text": "Car bomb kills four people in central Kyiv",
+    "context": "Prosecutors treat it as a terrorist attack.",
+    "vo": "A car exploded in the centre of Ukraine's capital, Kyiv, on Friday, killing four people. Ukrainian prosecutors are investigating the blast as a terrorist attack."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Ukraine"],
+      "bbox": [22.0, 44.2, 40.3, 52.5],
+      "places": [
+        {"name": "Kyiv", "lat": 50.4501, "lon": 30.5234, "main": true},
+        {"name": "Lviv", "lat": 49.8397, "lon": 24.0297},
+        {"name": "Odesa", "lat": 46.4825, "lon": 30.7233}
+      ],
+      "text": ["Blast in the *city centre* on Friday", "Mayor: not linked to an *air attack*"],
+      "vo": "The explosion happened on a street in the city centre. Police say two cars caught fire. Mayor Vitali Klitschko said the blast was not linked to a Russian air attack."
+    },
+    {
+      "type": "stat",
+      "number": "4",
+      "label": "people killed and one injured, the mayor says",
+      "text": "Investigated as a *terrorist attack*",
+      "vo": "Klitschko said four people were killed and one person was injured. Prosecutors have opened a terrorism investigation, and bomb disposal experts worked at the scene."
+    },
+    {
+      "type": "statement",
+      "text": ["A *senior commander* was killed, reports say", "Victims not *officially* named yet"],
+      "vo": "A Ukrainian law enforcement official told the Associated Press that a senior military commander was among the dead. Reuters, citing Ukrainian media, reported that a brigadier general and two other officers were killed. Officials have not yet confirmed who died."
+    }
+  ],
+  "title": "Car bomb kills four in central Kyiv, investigated as a terrorist attack",
+  "caption": "A car exploded in central Kyiv on Friday, killing four people and injuring one, according to Mayor Vitali Klitschko. Ukrainian prosecutors are investigating the blast as a terrorist attack. A law enforcement official told AP that a senior military commander was among the dead, but officials have not yet confirmed the victims' identities.",
+  "hashtags": ["world", "news", "dailynews", "ukraine", "kyiv"]
+}
