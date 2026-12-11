@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "edition": "morning",
+  "category": "politics",
+  "source": "Times of Israel, Al Jazeera",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "Gadi Eisenkot becomes Israel's prime minister",
+    "context": "Netanyahu loses power after a vote in parliament.",
+    "vo": "Gadi Eisenkot has been sworn in as Israel's prime minister. Parliament approved his government on Thursday, ending Benjamin Netanyahu's time in power."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "58",
+      "label": "lawmakers voted for the new government, 50 against",
+      "text": "Less than half of the *120* seats",
+      "vo": "Fifty-eight lawmakers backed the new government and fifty voted against, while others abstained. That is less than half of the hundred-and-twenty-seat parliament, so Eisenkot leads a minority government that relies on outside support."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Netanyahu led Israel for about *19 years*",
+        "He vows to *topple* the new government"
+      ],
+      "vo": "Netanyahu is Israel's longest-serving prime minister, with about nineteen years in office. He now leads the opposition. He has vowed to bring the new government down quickly."
+    },
+    {
+      "type": "quote",
+      "quote": "No Israeli should feel unwanted in their own country.",
+      "who": "Gadi Eisenkot",
+      "role": "Prime minister of Israel",
+      "vo": "Eisenkot, a sixty-six-year-old former army chief, promised to unite the country. He says his government will set up an inquiry into the October seventh attack."
+    }
+  ],
+  "title": "Gadi Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
+  "caption": "Israel's parliament approved Gadi Eisenkot's government by 58 votes to 50 on Thursday, and he was sworn in as prime minister. He leads a minority government that relies on outside support. Benjamin Netanyahu, Israel's longest-serving prime minister, moves into opposition and has vowed to topple the new government. Eisenkot says he will set up an inquiry into the October 7 attack.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "israel",
+    "netanyahu"
+  ]
+}
