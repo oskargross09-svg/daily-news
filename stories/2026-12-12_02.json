@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-12",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {
+    "Baric": "Bahreech",
+    "Gasic": "Gahsich",
+    "Prva": "Perva"
+  },
+  "headline": {
+    "text": "Blasts at Serbian explosives plant kill at least 11",
+    "context": "A chain of explosions hit a town near Belgrade.",
+    "vo": "A chain of explosions tore through an explosives factory near Serbia's capital, Belgrade, early on Saturday. At least eleven people were killed, officials say."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Serbia"
+      ],
+      "bbox": [
+        19.1,
+        44.05,
+        21.4,
+        45.35
+      ],
+      "places": [
+        {
+          "name": "Belgrade",
+          "lat": 44.8125,
+          "lon": 20.4612
+        },
+        {
+          "name": "Baric",
+          "lat": 44.648,
+          "lon": 20.259,
+          "main": true
+        }
+      ],
+      "text": [
+        "Blasts began *before dawn*",
+        "Authorities ordered the town *evacuated*"
+      ],
+      "vo": "The blasts hit the Prva Iskra plant in the town of Baric, south-west of Belgrade. Hardly a house was left undamaged, emergency officials say. Authorities ordered the town of about six thousand people to be evacuated.",
+      "max_scale": 30000,
+      "labels": [
+        {
+          "name": "Serbia",
+          "lat": 44.3,
+          "lon": 20.85
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "number": "1,300",
+      "label": "or more injured, officials say",
+      "vo": "More than one thousand three hundred people were injured, including dozens of children. A firefighter is among the dead. Officials say the air is safe, but drinking water in the area is contaminated.",
+      "text": "Dozens of *children* among the injured"
+    },
+    {
+      "type": "quote",
+      "quote": "We are not ruling out any possibility, including the possibility of sabotage.",
+      "who": "Bratislav Gasic",
+      "role": "Serbia's defence minister",
+      "vo": "The cause is still unclear. The factory's director says a first blast set off a chain reaction. Defence Minister Bratislav Gasic says sabotage is not ruled out, and prosecutors have opened an investigation."
+    }
+  ],
+  "title": "Blasts at Serbian explosives factory kill at least 11, more than 1,300 injured",
+  "caption": "A chain of explosions hit the Prva Iskra explosives factory in Baric, near Belgrade, early on Saturday, killing at least 11 people and injuring more than 1,300, officials say. The town of about 6,000 people was evacuated. The cause is unclear: Serbia's defence minister says sabotage is not ruled out, and prosecutors are investigating.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "serbia",
+    "explosion"
+  ]
+}
