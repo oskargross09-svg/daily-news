@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-12",
+  "edition": "morning",
+  "category": "world",
+  "source": "AFP, CNN",
+  "voice": "af_heart",
+  "say": {"Kyiv": "Keev", "Putin": "Pootin", "Zelenskyy": "Zelensky", "Zaporizhzhia": "Zappa-reezh-ya"},
+  "headline": {
+    "text": "Russia and Ukraine back holiday ceasefires",
+    "context": "Trump says Putin agreed in a phone call.",
+    "vo": "Russia and Ukraine have both backed short ceasefires over the holidays. US President Donald Trump says Vladimir Putin agreed to them in a phone call on Friday."
+  },
+  "beats": [
+    {
+      "type": "timeline",
+      "title": "The planned pauses",
+      "items": [
+        {"when": "Dec 24–26", "what": "Christmas, still under talks"},
+        {"when": "Dec 31–Jan 2", "what": "New Year ceasefire"},
+        {"when": "Jan 6–8", "what": "Orthodox Christmas ceasefire"}
+      ],
+      "vo": "A pause over Christmas is still being discussed, Trump says. Putin agreed to stop fighting from December thirty-first to January second. A second pause would run from January sixth to eighth."
+    },
+    {
+      "type": "stat",
+      "number": "3,404",
+      "label": "prisoners to be swapped, 1,702 from each side",
+      "text": "The *largest* exchange of the war, Zelenskyy says",
+      "vo": "Trump also announced a prisoner exchange. Three thousand four hundred and four prisoners are to return home, half from each country. Ukraine's President Zelenskyy called it the largest swap of the war."
+    },
+    {
+      "type": "map",
+      "focus": ["Ukraine"],
+      "bbox": [21.5, 43.6, 44.5, 53.0],
+      "places": [
+        {"name": "Kyiv", "lat": 50.4501, "lon": 30.5234},
+        {"name": "Zaporizhzhia", "lat": 47.8388, "lon": 35.1396, "main": true}
+      ],
+      "labels": [{"name": "Russia", "lat": 51.6, "lon": 40.0}],
+      "text": ["Details still being *worked out*", "At least *25* killed in bus strikes on Friday"],
+      "vo": "Details of the pauses are still being worked out. On Friday, Russian strikes on two buses in Zaporizhzhia killed at least twenty-five people, Ukrainian officials say. Earlier short truces have often been broken."
+    }
+  ],
+  "title": "Russia and Ukraine back holiday ceasefires and a 3,404-prisoner swap",
+  "caption": "US President Donald Trump says Vladimir Putin agreed to ceasefires from December 31 to January 2 and from January 6 to 8, and Ukraine's President Zelenskyy says Kyiv supports them. Both sides are also set to exchange 3,404 prisoners, the largest swap of the war. Details are still being worked out, and earlier short truces have often been broken.",
+  "hashtags": ["world", "news", "dailynews", "ukraine", "ceasefire"]
+}
