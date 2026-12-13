@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "edition": "evening",
+  "category": "politics",
+  "source": "AFP, Al Jazeera",
+  "voice": "af_heart",
+  "say": {"Xi": "Shee"},
+  "headline": {
+    "text": "World leaders gather in Miami for G20 summit",
+    "context": "Talks open Monday at a Trump-owned golf resort.",
+    "vo": "Leaders of the world's biggest economies are arriving in Florida for the G20 summit. Donald Trump hosts the two-day meeting, which opens on Monday."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["United States of America"],
+      "bbox": [-82.6, 24.6, -78.6, 27.9],
+      "places": [
+        {"name": "Doral", "lat": 25.8136, "lon": -80.3378, "main": true},
+        {"name": "Palm Beach", "lat": 26.677, "lon": -80.037}
+      ],
+      "route": ["Doral", "Palm Beach"],
+      "text": "Talks at Doral, dinner at *Mar-a-Lago*",
+      "vo": "The talks take place at Trump National Doral, a golf resort near Miami owned by the Trump family business. Critics call it a conflict of interest. Monday's dinner is at Mar-a-Lago in Palm Beach."
+    },
+    {
+      "type": "statement",
+      "text": ["Putin to join *by video*, Trump says", "Ukraine was *not invited*"],
+      "vo": "Trump says Russian president Vladimir Putin will join by video, with foreign minister Sergei Lavrov there in person. The Kremlin has not confirmed this. Ukraine was not invited, because it is not a member, Trump says. President Volodymyr Zelensky has criticised the decision."
+    },
+    {
+      "type": "stat",
+      "number": "4th",
+      "label": "Trump-Xi meeting this year, at a dinner on Tuesday",
+      "text": "Talks could help extend a *trade truce*",
+      "vo": "On Tuesday, Trump hosts Chinese president Xi Jinping for dinner, their fourth meeting this year. It could help extend a trade truce between the two countries."
+    }
+  ],
+  "title": "World leaders gather in Miami for a G20 summit hosted by Trump",
+  "caption": "Leaders of the world's biggest economies are arriving in Florida for a two-day G20 summit at Trump's Doral golf resort, opening Monday. Trump says Vladimir Putin will join by video, while Ukraine was not invited. The summit ends Tuesday with a Trump-Xi dinner that could help extend the US-China trade truce.",
+  "hashtags": ["politics", "news", "dailynews", "g20", "miami"]
+}
