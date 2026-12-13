@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-13",
+  "edition": "morning",
+  "category": "economy",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "Canada and India agree a free trade deal",
+    "context": "The leaders met in Ottawa after years of tension.",
+    "vo": "Canada and India have concluded talks on a free trade agreement. Prime ministers Mark Carney and Narendra Modi announced the deal in Ottawa on Saturday."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Canada", "India"],
+      "bbox": [-142, 5, 100, 72],
+      "places": [
+        {"name": "Ottawa", "lat": 45.4215, "lon": -75.6972, "main": true},
+        {"name": "New Delhi", "lat": 28.6139, "lon": 77.209}
+      ],
+      "text": "Ties broke down over a *2023 killing* in Canada",
+      "vo": "Relations collapsed after Canada linked Indian agents to the 2023 killing of a Sikh separatist near Vancouver. India denied any role, and both countries expelled diplomats."
+    },
+    {
+      "type": "stat",
+      "number": "95%",
+      "label": "of trade to see tariffs cut or removed, Carney says",
+      "text": "Farm and aerospace exports *gain access*",
+      "vo": "Carney says the deal will cut or remove tariffs on more than ninety-five percent of trade between the two countries. Canadian farm and aerospace exports would get easier access to India. The deal still has to be formally signed and approved."
+    },
+    {
+      "type": "quote",
+      "quote": "India also believes that the world today needs not new blocs, but new partnerships.",
+      "who": "Narendra Modi",
+      "role": "Prime minister of India",
+      "vo": "Both countries want to rely less on the United States, after tariffs imposed by President Trump. Carney aims to double Canada's exports outside the US by 2035."
+    }
+  ],
+  "title": "Canada and India agree free trade deal cutting tariffs on 95% of trade",
+  "caption": "Canada and India have concluded talks on a free trade agreement, announced by Mark Carney and Narendra Modi in Ottawa. Carney says it will cut or remove tariffs on more than 95% of trade, as both countries try to rely less on the US after Trump's tariffs. The deal follows a deep diplomatic rift since 2023 and still has to be formally signed and approved.",
+  "hashtags": ["economy", "news", "dailynews", "canada", "india"]
+}
