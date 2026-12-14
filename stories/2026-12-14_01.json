@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-14",
+  "edition": "morning",
+  "category": "world",
+  "source": "Reuters, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Chinakuri": "Cheenakoori",
+    "Asansol": "Aasunsole"
+  },
+  "headline": {
+    "text": "Dozens trapped after blast at Indian coal mine",
+    "context": "At least two workers died in West Bengal, officials say.",
+    "vo": "Rescue teams in eastern India are trying to reach dozens of coal miners trapped underground after an explosion on Sunday evening. At least two workers have died, officials say."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["India"],
+      "bbox": [84.6, 21.4, 89.6, 25.2],
+      "places": [
+        {"name": "Kolkata", "lat": 22.5726, "lon": 88.3639},
+        {"name": "Chinakuri mine", "lat": 23.705, "lon": 86.86, "main": true}
+      ],
+      "labels": [
+        {"name": "West Bengal", "lat": 22.75, "lon": 87.2}
+      ],
+      "text": ["Blast at the *Chinakuri* colliery", "About *230 km* from Kolkata"],
+      "vo": "The explosion hit the Chinakuri number three colliery near the city of Asansol. The mine is run for Eastern Coalfields, part of state-owned Coal India. The cause is not yet known, but early reports point to methane gas."
+    },
+    {
+      "type": "stat",
+      "number": "82",
+      "label": "workers were on the shift, officials say",
+      "text": "Five brought out, *two* of them died",
+      "vo": "Eighty-two workers were on the shift when the blast happened. Five were brought out, and two of them died, the mine's managing director says. The blast knocked out a ventilation fan, and teams are trying to restore it."
+    },
+    {
+      "type": "quote",
+      "quote": "Approximately 40 workers are believed to be in the underground mine awaiting safe evacuation.",
+      "who": "G. Kishan Reddy",
+      "role": "India's coal minister",
+      "vo": "India's coal minister says about forty workers are still in the mine. The air force has joined the rescue. He says the operator will be held accountable if an investigation finds negligence."
+    }
+  ],
+  "title": "Dozens of miners trapped after coal mine blast in India, at least two dead",
+  "caption": "An explosion at the Chinakuri No. 3 colliery near Asansol in West Bengal, India, on Sunday evening has left about 40 workers trapped underground, India's coal minister says. At least two workers died. Methane gas is suspected but the cause is not yet confirmed. The air force has joined the rescue, and the minister says the operator will be held accountable if negligence is found.",
+  "hashtags": ["world", "news", "dailynews", "india", "coalmine"]
+}
