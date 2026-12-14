@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, Xinhua",
+  "voice": "af_heart",
+  "say": {
+    "Huining": "Hoo way ning",
+    "Baiyin": "Bye-yin",
+    "Ningxia": "Ning sha",
+    "Gansu": "Gahnsoo",
+    "Xi": "Shee"
+  },
+  "headline": {
+    "text": "Earthquake kills at least 62 in northwest China",
+    "context": "The quake hit Gansu province early on Monday.",
+    "vo": "A strong earthquake has killed at least sixty-two people in northwest China, state media say. It struck Gansu province shortly after five on Monday morning, local time."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "China"
+      ],
+      "bbox": [
+        96.0,
+        30.5,
+        119.0,
+        43.5
+      ],
+      "places": [
+        {
+          "name": "Beijing",
+          "lat": 39.9042,
+          "lon": 116.4074
+        },
+        {
+          "name": "Huining county",
+          "lat": 35.6926,
+          "lon": 105.0532,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Gansu",
+          "lat": 38.6,
+          "lon": 100.6
+        },
+        {
+          "name": "Mongolia",
+          "lat": 42.6,
+          "lon": 104.0
+        }
+      ],
+      "text": [
+        "Epicentre in *Huining* county",
+        "*60* dead in Gansu, 2 in Ningxia"
+      ],
+      "vo": "The epicentre was in Huining county, near the city of Baiyin, at a depth of ten kilometres. China measured the quake at five point eight, the US Geological Survey at five point four. Sixty people died in Gansu, and two in the neighbouring Ningxia region."
+    },
+    {
+      "type": "stat",
+      "number": "120+",
+      "label": "people injured, state media say",
+      "text": "Rescuers search in *snow* and cold",
+      "vo": "More than one hundred and twenty people were injured. Many stone houses collapsed. Rescuers searched through rubble partly covered by snow, in freezing temperatures."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Xi orders rescue *from Miami*",
+        "Tents and *stoves* sent to the area"
+      ],
+      "vo": "President Xi Jinping, who is at the G20 summit in Miami, ordered a thorough search and rescue. Winter tents, stoves and heavy coats are being sent to the area, officials say."
+    }
+  ],
+  "title": "Earthquake in northwest China kills at least 62 people",
+  "caption": "A magnitude 5.8 earthquake struck Huining county in China's Gansu province early on Monday, killing at least 62 people and injuring more than 120, state media say. Sixty died in Gansu and two in neighbouring Ningxia. Rescuers searched collapsed stone houses in snow and freezing temperatures, while winter tents, stoves and coats are sent to survivors.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "china",
+    "earthquake"
+  ]
+}
