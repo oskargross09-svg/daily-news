@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-15",
+  "edition": "morning",
+  "category": "politics",
+  "source": "AP, Kyiv Independent",
+  "voice": "af_heart",
+  "say": {"Putin": "Pootin", "Kyiv": "Keev"},
+  "headline": {
+    "text": "Putin tells G20 Russia is open to peace",
+    "context": "European leaders say he alone can end the war.",
+    "vo": "Russia's President Vladimir Putin has told G20 leaders that Moscow is open to a peaceful settlement with Ukraine. European leaders hit back, saying he alone could end the war."
+  },
+  "beats": [
+    {
+      "type": "statement",
+      "text": ["Putin denies Russia *invaded* Ukraine", "Kyiv must *confirm its legitimacy*, he says"],
+      "vo": "Putin spoke by video from Russia to the summit near Miami. He said Russia is ready to work with Ukraine, the United States and Europe. But he denied that Russia invaded Ukraine, and said Kyiv's leadership must first confirm its legitimacy. Ukraine's law bans elections under martial law."
+    },
+    {
+      "type": "quote",
+      "quote": "President Putin, you choose to start this war, so you can end it any day. Why not today?",
+      "who": "Ursula von der Leyen",
+      "role": "President, European Commission",
+      "vo": "Britain's Andy Burnham said only Putin could end the killing now. European Commission president Ursula von der Leyen told him: you choose to start this war, so you can end it any day."
+    },
+    {
+      "type": "stat",
+      "number": "2nd",
+      "label": "time Putin has spoken to the G20 by video since 2022",
+      "text": "Ukraine was *not invited* to the summit",
+      "vo": "It was his second such address since the full-scale invasion. Ukraine, not a G20 member, was not invited. The summit ends today."
+    }
+  ],
+  "title": "Putin tells G20 Russia is open to peace, European leaders hit back",
+  "caption": "Speaking by video to the G20 summit near Miami, Vladimir Putin said Russia is ready to work on a peace settlement with Ukraine, but denied invading it and said Kyiv's leadership must first confirm its legitimacy. European leaders said Putin alone could end the war. The two-day summit ends on Tuesday.",
+  "hashtags": ["politics", "news", "dailynews", "g20", "ukraine"]
+}
