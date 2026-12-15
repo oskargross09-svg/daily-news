@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-15",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, Bloomberg",
+  "voice": "af_heart",
+  "say": {"Putin": "Pootin", "Kyiv": "Keev"},
+  "headline": {
+    "text": "Russia and Ukraine begin largest prisoner swap",
+    "context": "Each side is to free 1,702 prisoners of war.",
+    "vo": "Russia and Ukraine have begun their largest prisoner exchange since the full-scale invasion in 2022. Over two days, each side is set to hand over one thousand seven hundred and two prisoners of war."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Belarus", "Ukraine"],
+      "bbox": [22.0, 44.5, 40.5, 56.5],
+      "places": [
+        {"name": "Minsk", "lat": 53.9006, "lon": 27.559},
+        {"name": "Kyiv", "lat": 50.4501, "lon": 30.5234},
+        {"name": "Gomel", "lat": 52.4345, "lon": 30.9754, "main": true}
+      ],
+      "labels": [
+        {"name": "Russia", "lat": 54.0, "lon": 37.5}
+      ],
+      "text": ["Prisoners flown to *Gomel* airport", "Handover at the *Ukrainian border*"],
+      "vo": "The swap is taking place in Belarus. Prisoners are flown to the airport in Gomel, then taken by bus to the border with Ukraine, Belarusian state media say."
+    },
+    {
+      "type": "stat",
+      "number": "3,404",
+      "label": "prisoners of war set to return home in total",
+      "text": "Sides still *far apart* on peace terms",
+      "vo": "In total, three thousand four hundred and four people are set to return home. But both sides remain far apart on the terms of a peace deal."
+    },
+    {
+      "type": "timeline",
+      "title": "How it came about",
+      "items": [
+        {"when": "November", "what": "Deal agreed in Abu Dhabi"},
+        {"when": "Last week", "what": "Trump announces the swap"},
+        {"when": "Tuesday", "what": "Exchange begins in Belarus"},
+        {"when": "Wednesday", "what": "Due to be completed"}
+      ],
+      "vo": "The exchange was agreed at US-mediated talks in Abu Dhabi in November. Donald Trump announced it last week after a call with Vladimir Putin. The handover began in Belarus on Tuesday. It is due to be completed on Wednesday."
+    }
+  ],
+  "title": "Russia and Ukraine begin their largest prisoner swap of the war",
+  "caption": "Russia and Ukraine have begun exchanging 3,404 prisoners of war in Belarus, 1,702 from each side, the largest swap since the 2022 invasion. The deal was agreed at US-mediated talks in Abu Dhabi in November. The exchange is due to end on Wednesday, while the two sides remain far apart on a peace deal.",
+  "hashtags": ["world", "news", "dailynews", "ukraine", "russia"]
+}
