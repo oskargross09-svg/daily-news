@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-16",
+  "edition": "evening",
+  "category": "world",
+  "source": "CNN, Kyiv Independent",
+  "voice": "af_heart",
+  "say": {
+    "Huta": "Hoota",
+    "Kyiv": "Keev"
+  },
+  "headline": {
+    "text": "US, Ukraine and Russia hold talks at Belarus border",
+    "context": "Each side has now freed 1,002 prisoners of war.",
+    "vo": "Officials from the United States, Ukraine and Russia have held talks at the border between Belarus and Ukraine, as the two warring sides completed the second day of their largest prisoner swap."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Belarus",
+        "Ukraine"
+      ],
+      "bbox": [
+        26.0,
+        49.0,
+        36.0,
+        54.5
+      ],
+      "places": [
+        {
+          "name": "Minsk",
+          "lat": 53.9006,
+          "lon": 27.559
+        },
+        {
+          "name": "Kyiv",
+          "lat": 50.4501,
+          "lon": 30.5234
+        },
+        {
+          "name": "Nova Huta",
+          "lat": 52.0744,
+          "lon": 30.9694,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Russia",
+          "lat": 53.6,
+          "lon": 34.6
+        }
+      ],
+      "text": [
+        "Talks at the *Nova Huta* border crossing",
+        "US envoys *Witkoff and Kushner* attend"
+      ],
+      "vo": "The closed-door meeting took place at the Nova Huta border crossing near Gomel. US envoys Steve Witkoff and Jared Kushner attended, along with Ukraine's top negotiators and Russia's ambassador to Belarus."
+    },
+    {
+      "type": "stat",
+      "number": "1,002",
+      "label": "prisoners of war freed by each side in two days",
+      "text": "About *700 more* each due by year end",
+      "vo": "Over two days, each side freed one thousand and two prisoners of war, officials say. Ukraine says about seven hundred more are to be exchanged before the end of the year."
+    },
+    {
+      "type": "quote",
+      "quote": "We discussed additional humanitarian initiatives that could be carried out through the work of our delegations.",
+      "who": "David Arakhamia",
+      "role": "Ukrainian negotiator",
+      "vo": "Ukrainian negotiator David Arakhamia said they discussed additional humanitarian initiatives. The Kremlin says the meeting was about the prisoner exchange. No progress towards a peace deal has been announced."
+    }
+  ],
+  "title": "US, Ukraine and Russia hold talks at the Belarus border as prisoner swap continues",
+  "caption": "Officials from the US, Ukraine and Russia met behind closed doors at the Nova Huta crossing on the Belarus-Ukraine border, with US envoys Steve Witkoff and Jared Kushner attending. Over two days, each side freed 1,002 prisoners of war, and Ukraine says about 700 more are to be exchanged by the end of the year. No progress towards a peace deal has been announced.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "ukraine",
+    "russia"
+  ]
+}
