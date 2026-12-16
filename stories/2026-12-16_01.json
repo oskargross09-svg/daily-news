@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-16",
+  "edition": "morning",
+  "category": "politics",
+  "source": "Reuters, ABC News",
+  "voice": "af_heart",
+  "say": {"Putin": "Pootin", "Volodymyr": "Volohdeemir"},
+  "headline": {
+    "text": "Zelensky says he is ready to step down for peace",
+    "context": "He told Reuters he would not seek re-election.",
+    "vo": "Ukraine's President Volodymyr Zelensky says he is ready to step down, and not run again, if that would help end the war with Russia."
+  },
+  "beats": [
+    {
+      "type": "quote",
+      "quote": "If the price is me, I'm ready yesterday.",
+      "who": "Volodymyr Zelensky",
+      "role": "President of Ukraine",
+      "vo": "He told Reuters: if the price is me, I'm ready yesterday. At the G20 summit, Vladimir Putin said Ukraine needed a legitimate government before any peace deal. Zelensky says Putin uses that argument to avoid peace talks."
+    },
+    {
+      "type": "stat",
+      "number": "60-90",
+      "label": "days of ceasefire needed before any election, Zelensky says",
+      "text": "Martial law *bans elections* in wartime",
+      "vo": "His term officially ended in 2024, but martial law bars elections during the war. He says a vote would need a ceasefire of at least sixty to ninety days, and US-backed security guarantees."
+    },
+    {
+      "type": "statement",
+      "text": ["Ready to freeze the *current front line*", "Ukraine meets *US envoys* on Wednesday"],
+      "vo": "Zelensky also said he was ready to freeze the fighting along the current front line. On Wednesday, Ukrainian negotiators are due to meet US envoys Steve Witkoff and Jared Kushner at the border with Belarus."
+    }
+  ],
+  "title": "Zelensky says he is ready to step down if it helps end the war",
+  "caption": "Ukraine's President Volodymyr Zelensky told Reuters he would step down and not seek re-election if that would help end the war with Russia. He says an election would need a ceasefire of at least 60 to 90 days and US-backed security guarantees. Ukrainian negotiators are due to meet US envoys at the Belarus border on Wednesday.",
+  "hashtags": ["politics", "news", "dailynews", "ukraine", "zelensky"]
+}
