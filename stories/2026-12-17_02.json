@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "edition": "evening",
+  "category": "politics",
+  "source": "ABC News, Philstar",
+  "voice": "af_heart",
+  "say": {"Duterte": "Dooterteh", "Davao": "Dahvow", "Marcos": "Markoss"},
+  "headline": {
+    "text": "Philippine Senate removes Vice President Sara Duterte",
+    "context": "She is barred from public office for life.",
+    "vo": "The Philippine Senate has convicted Vice President Sara Duterte in her impeachment trial. She is removed from office and barred from holding public office for life."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Philippines"],
+      "bbox": [116.0, 4.5, 128.0, 19.5],
+      "places": [
+        {"name": "Manila", "lat": 14.5995, "lon": 120.9842, "main": true},
+        {"name": "Davao City", "lat": 7.1907, "lon": 125.4553}
+      ],
+      "text": ["Senate verdict in *Manila*", "Duterte stayed away from the vote"],
+      "vo": "The vote took place on Thursday in Manila. Duterte, whose family's base is Davao City in the south, did not attend and has called the case political persecution."
+    },
+    {
+      "type": "stat",
+      "number": "15",
+      "label": "senators voted to convict, 14 were needed",
+      "text": "*4* voted to acquit, one abstained",
+      "vo": "Fifteen senators voted to convict her on a charge of unexplained wealth, one more than needed. Four voted to acquit and one abstained. Prosecutors said she held at least eight hundred and seventeen million pesos she could not account for."
+    },
+    {
+      "type": "statement",
+      "text": ["Her *2028* presidential bid is over", "Marcos must name a *new vice president*"],
+      "vo": "The ruling ends her plan to run for president in 2028, a race in which she had led polls. President Ferdinand Marcos Junior, her former ally, must now nominate a new vice president from Congress."
+    }
+  ],
+  "title": "Philippine Senate convicts Vice President Sara Duterte and bars her from office for life",
+  "caption": "The Philippine Senate voted 15-4, with one abstention, to convict Vice President Sara Duterte over unexplained wealth, removing her from office and barring her from public office for life. Duterte denies wrongdoing and called the trial political persecution. The ruling ends her plan to run for president in 2028, and President Ferdinand Marcos Jr. must now nominate a new vice president from Congress.",
+  "hashtags": ["politics", "news", "dailynews", "philippines", "saraduterte"]
+}
