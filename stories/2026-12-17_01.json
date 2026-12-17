@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-17",
+  "edition": "morning",
+  "category": "world",
+  "source": "Reuters, Al Jazeera",
+  "voice": "af_heart",
+  "say": {
+    "Guterres": "Gootehresh"
+  },
+  "headline": {
+    "text": "Israeli fire kills four UN peacekeepers in Syria",
+    "context": "The soldiers from Nepal served near Mount Hermon.",
+    "vo": "Four United Nations peacekeepers from Nepal have been killed after an Israeli artillery shell hit their position in southern Syria, the UN says."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Syria"
+      ],
+      "bbox": [
+        35.0,
+        32.5,
+        36.9,
+        34.1
+      ],
+      "places": [
+        {
+          "name": "Quneitra",
+          "lat": 33.1256,
+          "lon": 35.8244
+        },
+        {
+          "name": "Mount Hermon",
+          "lat": 33.4164,
+          "lon": 35.8572,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Israel",
+          "lat": 32.75,
+          "lon": 35.25
+        },
+        {
+          "name": "Lebanon",
+          "lat": 33.75,
+          "lon": 35.55
+        },
+        {
+          "name": "Syria",
+          "lat": 32.95,
+          "lon": 36.45
+        }
+      ],
+      "text": [
+        "UN post hit near *Mount Hermon*",
+        "Israeli troops in the buffer zone *since 2024*"
+      ],
+      "vo": "The shell struck a UN observer post near Mount Hermon, in the buffer zone between Israel and Syria. Israeli troops have operated in the zone since the fall of Bashar al-Assad in December 2024.",
+      "max_scale": 20000
+    },
+    {
+      "type": "stat",
+      "number": "4",
+      "label": "Nepalese peacekeepers killed, the UN says",
+      "text": "At least *12* others were wounded",
+      "vo": "At least twelve other peacekeepers were wounded. UN chief António Guterres expressed deep condolences, and Nepal called it a heinous attack."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Israel says the hit was *unintended*",
+        "UN vote on the mission *due Thursday*"
+      ],
+      "vo": "Israel's military says the shell veered off its target and hit the post by mistake, and it has ordered an investigation. The UN Security Council is due to vote on Thursday on extending the mission, which has monitored the ceasefire line since 1974."
+    }
+  ],
+  "title": "Israeli artillery fire kills four Nepalese UN peacekeepers in southern Syria",
+  "caption": "An Israeli artillery shell hit a UN observer post near Mount Hermon in southern Syria, killing four peacekeepers from Nepal and wounding at least 12 others, the UN says. Israel's military says the shell veered off target by mistake and has ordered an investigation. The UN Security Council is due to vote on Thursday on extending the mission, which has monitored the Israel-Syria ceasefire line since 1974.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "syria",
+    "unpeacekeepers"
+  ]
+}
