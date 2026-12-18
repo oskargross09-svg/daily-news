@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-18",
+  "edition": "evening",
+  "category": "politics",
+  "source": "AP, Council of the EU",
+  "voice": "af_heart",
+  "headline": {
+    "text": "Ukraine and Moldova open final EU membership talks",
+    "context": "Talks now cover all six policy areas, the EU says.",
+    "vo": "Ukraine and Moldova have opened the last areas of their talks to join the European Union. Negotiations now cover every policy area, a major symbolic step for both countries."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Ukraine", "Moldova"],
+      "bbox": [1.0, 42.0, 41.0, 54.5],
+      "places": [
+        {"name": "Brussels", "lat": 50.8503, "lon": 4.3517, "main": true},
+        {"name": "Kyiv", "lat": 50.4501, "lon": 30.5234},
+        {"name": "Chisinau", "lat": 47.0105, "lon": 28.8638}
+      ],
+      "text": ["Talks opened in *Brussels* on Friday", "Final areas include *energy* and farming"],
+      "vo": "The talks were opened at meetings in Brussels on Friday. The final areas cover the environment, transport, energy, agriculture and regional aid."
+    },
+    {
+      "type": "timeline",
+      "title": "Road to the EU",
+      "items": [
+        {"when": "Feb 2022", "what": "Ukraine applies to join"},
+        {"when": "Jun 2024", "what": "Membership talks launched"},
+        {"when": "Jun 2026", "what": "First policy area opens"},
+        {"when": "Dec 2026", "what": "All six areas now open"}
+      ],
+      "vo": "Ukraine applied less than a week after Russia's full-scale invasion in 2022. Membership talks with both countries were launched in June 2024. The first area of detailed talks opened this June. Now, all six are open."
+    },
+    {
+      "type": "quote",
+      "quote": "This gives us a clear to-do list of reforms.",
+      "who": "Marta Kos",
+      "role": "EU Enlargement Commissioner",
+      "vo": "EU Enlargement Commissioner Marta Kos said the rule of law and the fight against corruption are key. She could not say when Ukraine might join. Every step still needs the support of all twenty-seven member states."
+    }
+  ],
+  "title": "Ukraine and Moldova open the final areas of their EU membership talks",
+  "caption": "The EU has opened the last two clusters of accession talks with Ukraine and Moldova, so negotiations now cover all six policy areas. The new areas include the environment, transport, energy and agriculture. EU Enlargement Commissioner Marta Kos says reforms on the rule of law and corruption are key, and no date for membership has been set.",
+  "hashtags": ["politics", "news", "dailynews", "ukraine", "eu"]
+}
