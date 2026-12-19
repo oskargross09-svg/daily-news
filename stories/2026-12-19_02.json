@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-19",
+  "edition": "evening",
+  "category": "politics",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {
+    "Guterres": "Goo terresh",
+    "António": "Antonio"
+  },
+  "headline": {
+    "text": "UN to name caretaker after failing to pick new chief",
+    "context": "Guterres leaves office on December 31.",
+    "vo": "The UN Security Council has agreed to name a caretaker to lead the United Nations, diplomats say. It could not agree on a successor to Secretary-General António Guterres, whose term ends on December 31."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "11",
+      "label": "failed votes in the Security Council since July",
+      "text": "No candidate won all *five* permanent members",
+      "vo": "The council has voted eleven times since July. None of the seven candidates won the backing of all five permanent members, each of which holds a veto."
+    },
+    {
+      "type": "timeline",
+      "title": "What happens next",
+      "items": [
+        {
+          "when": "Friday",
+          "what": "Caretaker agreed"
+        },
+        {
+          "when": "Monday",
+          "what": "Council to formalise choice"
+        },
+        {
+          "when": "Jan 1",
+          "what": "Caretaker takes over"
+        }
+      ],
+      "vo": "Diplomats say the council agreed on Catherine Pollard, a senior UN official from Guyana. Members are due to meet on Monday to formalise the choice, before the General Assembly decides. The caretaker would take over on January 1, at first for two months."
+    },
+    {
+      "type": "quote",
+      "quote": "I think that that can do nothing but weaken the image of the organization.",
+      "who": "Eloy Alfaro de Alba",
+      "role": "Panama's ambassador to the UN",
+      "vo": "It is the first time since 1961 that the council has failed to choose a leader. Panama's ambassador said the failed process could weaken the organisation's image."
+    }
+  ],
+  "title": "UN to name a caretaker leader after failing to choose a new secretary-general",
+  "caption": "The UN Security Council has agreed to appoint a caretaker after eleven votes failed to produce a successor to Secretary-General António Guterres, whose term ends on December 31. Diplomats say senior UN official Catherine Pollard of Guyana is the choice; the council is due to formalise it on Monday before the General Assembly decides. The caretaker would serve for two months at first while the search goes on.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "unitednations",
+    "guterres"
+  ]
+}
