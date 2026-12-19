@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-19",
+  "edition": "morning",
+  "category": "world",
+  "source": "CBS News, ABC News",
+  "voice": "af_heart",
+  "say": {"Mangione": "Man Joany"},
+  "headline": {
+    "text": "Luigi Mangione sentenced to 35 years in prison",
+    "context": "He admitted killing a health insurance CEO in 2024.",
+    "vo": "Luigi Mangione has been sentenced to more than thirty-five years in a US federal prison. He admitted killing UnitedHealthcare chief executive Brian Thompson in New York in 2024."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "35",
+      "label": "years and five months in federal prison",
+      "text": "Prosecutors had asked for *life*",
+      "vo": "Judge Margaret Garnett handed down the sentence on Friday. It is longer than federal guidelines suggested, but shorter than the life term prosecutors wanted."
+    },
+    {
+      "type": "timeline",
+      "title": "How the case unfolded",
+      "items": [
+        {"when": "Dec 2024", "what": "CEO shot in Manhattan"},
+        {"when": "Jan 2026", "what": "Death penalty ruled out"},
+        {"when": "Aug 2026", "what": "Pleads guilty to stalking"},
+        {"when": "Dec 2026", "what": "Sentenced in federal court"}
+      ],
+      "vo": "Thompson was shot in Midtown Manhattan in December 2024. In January, a judge ruled out the death penalty. In August, Mangione pleaded guilty to two federal stalking charges. On Friday, he was sentenced."
+    },
+    {
+      "type": "quote",
+      "quote": "No one can impose their beliefs through violence.",
+      "who": "Jamie McDonald",
+      "role": "US Attorney, Southern District of New York",
+      "vo": "In court, Mangione said he knew what he did was illegal. Thompson's family said the sentence does not fully reflect the crime. He still faces a separate murder trial in New York state court."
+    }
+  ],
+  "title": "Luigi Mangione sentenced to more than 35 years for killing UnitedHealthcare CEO",
+  "caption": "A US federal judge sentenced Luigi Mangione to 425 months in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson in Manhattan. He had pleaded guilty to federal stalking charges; prosecutors had sought life. He still faces a separate murder case in New York state court.",
+  "hashtags": ["world", "news", "dailynews", "mangione", "newyork"]
+}
