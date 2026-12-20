@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-20",
+  "edition": "morning",
+  "category": "politics",
+  "source": "AP, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Lyon": "Leeon",
+    "Rennes": "Ren"
+  },
+  "headline": {
+    "text": "France arrests hundreds at cost-of-living protests",
+    "context": "About 70,000 police were deployed nationwide.",
+    "vo": "French police arrested hundreds of people on Saturday, as protests over the cost of living took place across the country. About seventy thousand officers were deployed, officials say."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "370",
+      "label": "arrests across France on Saturday, officials say",
+      "text": "About *73,000* protesters, ministry says",
+      "vo": "The interior ministry counted three hundred and seventy arrests and about seventy-three thousand protesters. That is far fewer than the hundreds of thousands who marched in October and November."
+    },
+    {
+      "type": "map",
+      "focus": ["France"],
+      "bbox": [-5.5, 41.2, 9.8, 51.3],
+      "places": [
+        {"name": "Paris", "lat": 48.8566, "lon": 2.3522, "main": true},
+        {"name": "Rennes", "lat": 48.1173, "lon": -1.6778},
+        {"name": "Lyon", "lat": 45.7640, "lon": 4.8357},
+        {"name": "Bordeaux", "lat": 44.8378, "lon": -0.5792},
+        {"name": "Marseille", "lat": 43.2965, "lon": 5.3698}
+      ],
+      "text": [
+        "Marches banned in *city centres*",
+        "Tear gas used in several cities"
+      ],
+      "vo": "Marches were banned in the centres of Paris and other big cities, during a busy Christmas shopping weekend. Police used tear gas in several places, including Paris, Marseille, Lyon and Rennes."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Protests began in *September* over schools",
+        "Anger widened to *prices* and wages"
+      ],
+      "vo": "The movement began in September, when students protested over teacher shortages. It grew into wider anger over prices and wages. Students say the government's concessions do not go far enough."
+    }
+  ],
+  "title": "France arrests hundreds as police clamp down on cost-of-living protests",
+  "caption": "French police arrested 370 people on Saturday as about 73,000 people joined cost-of-living protests across the country, according to the interior ministry. Around 70,000 officers were deployed and marches were banned in the centres of Paris and other cities during the pre-Christmas shopping weekend. The movement began with student protests in September and has grown into wider anger over prices and wages.",
+  "hashtags": ["politics", "news", "dailynews", "france", "protests"]
+}
