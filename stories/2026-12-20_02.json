@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-20",
+  "edition": "evening",
+  "category": "politics",
+  "source": "AP, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Eisenkot": "Eyezen Kott",
+    "Ayalon": "Ah-yah-lon"
+  },
+  "headline": {
+    "text": "Netanyahu supporters clash with police in Israel",
+    "context": "Police say 43 officers were hurt in Tel Aviv.",
+    "vo": "Protests against Israel's new government turned violent in Tel Aviv on Saturday night. Supporters of former prime minister Benjamin Netanyahu clashed with police."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Israel"],
+      "bbox": [34.1, 31.2, 35.7, 32.7],
+      "places": [
+        {"name": "Tel Aviv", "lat": 32.0853, "lon": 34.7818, "main": true}
+      ],
+      "text": [
+        "Protesters blocked the *Ayalon Highway*",
+        "Fires set, stones thrown at police"
+      ],
+      "vo": "Thousands gathered in central Tel Aviv. Some broke through police barriers onto the main Ayalon Highway, lit fires and threw stones. Police used water cannon and stun grenades."
+    },
+    {
+      "type": "stat",
+      "number": "43",
+      "label": "police officers injured, police say",
+      "text": "More than *20* people arrested",
+      "vo": "Police say forty-three officers were injured, thirteen of them taken to hospital. At least two dozen protesters were also treated in hospital, and more than twenty people were arrested."
+    },
+    {
+      "type": "quote",
+      "quote": "We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence.",
+      "who": "Benjamin Netanyahu",
+      "role": "Former prime minister",
+      "vo": "Netanyahu lost power in a parliament vote on December tenth. He opposes the new government's reliance on Arab lawmakers, and told the crowd he would fight it in the streets. Prime Minister Gadi Eisenkot condemned the violence."
+    }
+  ],
+  "title": "Netanyahu supporters clash with police as Israel protests turn violent",
+  "caption": "Protests by supporters of Benjamin Netanyahu against Israel's new government turned violent in Tel Aviv on Saturday night. Police say 43 officers were injured and more than 20 people were arrested after protesters blocked the Ayalon Highway and set fires. Prime Minister Gadi Eisenkot, who ousted Netanyahu in a parliament vote on December 10, condemned the violence, while Netanyahu vowed to keep fighting the government.",
+  "hashtags": ["politics", "news", "dailynews", "israel", "telaviv"]
+}
