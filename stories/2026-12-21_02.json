@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-21",
+  "edition": "evening",
+  "category": "politics",
+  "source": "Reuters, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Hasina": "Ha-seena",
+    "Gopalganj": "Gopalgunj"
+  },
+  "headline": {
+    "text": "Bangladesh tightens security before Hasina's return",
+    "context": "At least nine people died in clashes on Saturday.",
+    "vo": "Bangladesh has given army officers policing powers ahead of the planned return of former prime minister Sheikh Hasina. She says she will come back from India by December thirty-first."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Bangladesh"
+      ],
+      "bbox": [
+        87.8,
+        20.9,
+        93.0,
+        26.8
+      ],
+      "places": [
+        {
+          "name": "Dhaka",
+          "lat": 23.8103,
+          "lon": 90.4125
+        },
+        {
+          "name": "Gopalganj",
+          "lat": 23.005,
+          "lon": 89.8266,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "India",
+          "lat": 24.6,
+          "lon": 88.1
+        },
+        {
+          "name": "Bay of Bengal",
+          "lat": 21.4,
+          "lon": 90.2
+        }
+      ],
+      "text": [
+        "Clashes in Hasina's *stronghold* Gopalganj",
+        "Barricades along the *Indian border*"
+      ],
+      "vo": "On Saturday, her supporters clashed with security forces in her stronghold, Gopalganj. Border guards now patrol eleven districts, with barricades along the Indian border."
+    },
+    {
+      "type": "stat",
+      "number": "9",
+      "label": "killed, at least, in Saturday's clashes, police say",
+      "text": "Nearly *100* injured, many by gunshots",
+      "vo": "Police and hospital officials say at least nine people were killed and nearly one hundred injured. Hasina claims at least twelve died, which could not be verified."
+    },
+    {
+      "type": "timeline",
+      "title": "How it got here",
+      "items": [
+        {
+          "when": "Aug 2024",
+          "what": "Hasina flees to India"
+        },
+        {
+          "when": "Nov 2025",
+          "what": "Sentenced to death in absentia"
+        },
+        {
+          "when": "Now",
+          "what": "Dhaka seeks her extradition"
+        }
+      ],
+      "vo": "Hasina fled to India in 2024, after a student-led uprising ended her rule. A tribunal later sentenced her to death in absentia, a verdict she rejects. The government now wants India to extradite her."
+    }
+  ],
+  "title": "Bangladesh tightens security as ousted leader Sheikh Hasina plans to return from India",
+  "caption": "Bangladesh has given army officers serving with border guards nationwide policing powers ahead of former prime minister Sheikh Hasina's planned return from India by December 31. At least nine people were killed in clashes between her supporters and security forces on Saturday, police and hospital officials say. Hasina was sentenced to death in absentia, and the government has asked India to extradite her.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "bangladesh",
+    "sheikhhasina"
+  ]
+}
