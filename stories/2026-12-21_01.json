@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-21",
+  "edition": "morning",
+  "category": "world",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {
+    "Khmara": "Hamara",
+    "Yevhenii": "Yevhenee"
+  },
+  "headline": {
+    "text": "Ukraine says strikes cut transport across Crimean Bridge",
+    "context": "Kyiv says the bridge's railway is now unusable.",
+    "vo": "Ukraine says its latest strikes have completely halted transport across the Crimean Bridge. The bridge links mainland Russia with the occupied peninsula."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Ukraine"
+      ],
+      "bbox": [
+        32.9,
+        44.1,
+        39.3,
+        46.6
+      ],
+      "places": [
+        {
+          "name": "Sevastopol",
+          "lat": 44.6167,
+          "lon": 33.5254
+        },
+        {
+          "name": "Crimean Bridge",
+          "lat": 45.305,
+          "lon": 36.51,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Crimea",
+          "lat": 45.35,
+          "lon": 34.2
+        },
+        {
+          "name": "Black Sea",
+          "lat": 44.35,
+          "lon": 36.3
+        },
+        {
+          "name": "Russia",
+          "lat": 45.9,
+          "lon": 38.7
+        }
+      ],
+      "text": [
+        "Second attack on the bridge *in three days*",
+        "Road section destroyed in November"
+      ],
+      "vo": "The attack came overnight into Sunday, the second in three days. Earlier strikes in November destroyed the road section of the bridge. Now Kyiv says the railway section cannot be used either."
+    },
+    {
+      "type": "stat",
+      "number": "20+",
+      "label": "hits on the railway section, Ukraine's military says",
+      "text": "Russian-installed official: *200+* drones and missiles",
+      "vo": "Ukraine's military says it hit the railway more than twenty times, damaging an arch, a support pillar and the tracks. Crimea's Russian-installed leader says more than two hundred drones and missiles were launched. Russian authorities say train traffic is suspended while the bridge is inspected."
+    },
+    {
+      "type": "quote",
+      "quote": "The only place where the Kerch Bridge truly belongs is at the bottom of the Black Sea.",
+      "who": "Yevhenii Khmara",
+      "role": "Ukraine's defence minister",
+      "vo": "Ukraine's defence minister, Yevhenii Khmara, said the bridge belongs at the bottom of the Black Sea. The strikes come ahead of planned holiday ceasefires mediated by the United States."
+    }
+  ],
+  "title": "Ukraine says new strikes halted all transport across the Crimean Bridge",
+  "caption": "Ukraine's military says strikes overnight into Sunday hit the railway section of the Crimean Bridge more than 20 times, completely halting transport to occupied Crimea. The road section was already destroyed in November, and Russian authorities say train traffic is suspended while the structure is inspected. The attack comes ahead of planned holiday ceasefires mediated by the United States.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "ukraine",
+    "crimea"
+  ]
+}
