@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-22",
+  "edition": "evening",
+  "category": "tech",
+  "source": "AFP, ABC News",
+  "voice": "af_heart",
+  "say": {
+    "ASML": "A-S-M-L",
+    "Leyen": "Lyen"
+  },
+  "headline": {
+    "text": "China threatens countermeasures over US chip bill",
+    "context": "Congress passed tighter export controls on AI chips.",
+    "vo": "China says it will take countermeasures after the US Congress passed a bill tightening export controls on advanced AI chips, AFP reports."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "331-0",
+      "label": "House vote on Monday, after the Senate passed it unanimously",
+      "text": "The bill now goes to *Trump* to sign or veto.",
+      "vo": "The House passed it by three hundred thirty-one votes to zero on Monday, after a unanimous Senate vote. It requires chipmakers to track where their chips end up. President Trump has not said whether he will sign it."
+    },
+    {
+      "type": "map",
+      "focus": [
+        "Netherlands",
+        "Japan",
+        "China"
+      ],
+      "bbox": [
+        -5,
+        20,
+        145,
+        60
+      ],
+      "places": [
+        {
+          "name": "ASML, Veldhoven",
+          "lat": 51.4203,
+          "lon": 5.4044
+        },
+        {
+          "name": "Beijing",
+          "lat": 39.9042,
+          "lon": 116.4074,
+          "main": true
+        }
+      ],
+      "text": [
+        "Allies must *match* US limits on chip machines",
+        "ASML warns of worse *chip shortages*"
+      ],
+      "vo": "It also pushes allies such as the Netherlands and Japan to match US limits on selling chipmaking machines to China. Dutch company ASML said this could worsen chip shortages. Its shares fell on Tuesday.",
+      "labels": [
+        {
+          "name": "Japan",
+          "lat": 37.5,
+          "lon": 140.5
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "quote": "Seriously undermines the international economic and trade order",
+      "who": "Commerce ministry",
+      "role": "China",
+      "vo": "China's commerce ministry said the bill seriously undermines the international trade order. EU chief Ursula von der Leyen said she regrets the vote. A trade truce between the US and China expires on January tenth."
+    }
+  ],
+  "title": "China threatens countermeasures after US Congress passes AI chip export bill",
+  "caption": "The US Congress has passed a bill tightening export controls on advanced AI chips, including rules that push allies like the Netherlands and Japan to limit sales of chipmaking equipment to China. China's commerce ministry says it will take countermeasures, and the EU has expressed regret. President Trump has not yet said whether he will sign the bill.",
+  "hashtags": [
+    "tech",
+    "news",
+    "dailynews",
+    "chips",
+    "china"
+  ]
+}
