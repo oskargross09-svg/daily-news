@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-22",
+  "edition": "morning",
+  "category": "world",
+  "source": "Reuters, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Bitar": "Bee-tar",
+    "Aoun": "Ah-oon",
+    "Diab": "Deeab"
+  },
+  "headline": {
+    "text": "Lebanon indicts former officials over Beirut blast",
+    "context": "Former army chief detained in Beirut on Monday.",
+    "vo": "A Lebanese judge has charged former senior officials over the 2020 Beirut port explosion, Reuters and AFP report."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Lebanon"
+      ],
+      "bbox": [
+        34.9,
+        32.95,
+        36.8,
+        34.75
+      ],
+      "places": [
+        {
+          "name": "Beirut port",
+          "lat": 33.9017,
+          "lon": 35.5186,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Mediterranean",
+          "lat": 33.15,
+          "lon": 34.0
+        },
+        {
+          "name": "Syria",
+          "lat": 34.6,
+          "lon": 37.3
+        }
+      ],
+      "text": "Ammonium nitrate stored at the port for *years*",
+      "vo": "In August 2020, ammonium nitrate stored at the port for years exploded. More than two hundred and twenty people were killed and over six thousand five hundred injured."
+    },
+    {
+      "type": "stat",
+      "number": "8",
+      "label": "former army and security officials detained in court",
+      "text": "Arrest warrant for ex-prime minister *Hassan Diab*",
+      "vo": "Judge Tarek Bitar called it an accumulation of mistakes, not a conspiracy. On Monday, former army chief Jean Kahwaji and seven other ex-officials were detained. Former prime minister Hassan Diab faces a warrant, and ex-president Michel Aoun's file goes to parliament."
+    },
+    {
+      "type": "timeline",
+      "title": "How it got here",
+      "items": [
+        {
+          "when": "2023–24",
+          "what": "Probe frozen for two years"
+        },
+        {
+          "when": "2025",
+          "what": "Bitar resumes investigation"
+        },
+        {
+          "when": "Next",
+          "what": "Trial at Judicial Council"
+        }
+      ],
+      "vo": "Political pressure froze the probe for nearly two years. Bitar resumed it in early 2025. The case now goes to trial before the Judicial Council."
+    }
+  ],
+  "title": "Lebanese judge charges former officials over 2020 Beirut port explosion",
+  "caption": "Judge Tarek Bitar has issued his indictment over the August 2020 Beirut port explosion, which killed more than 220 people. Former army chief Jean Kahwaji and seven other former security officials were detained, and there is a warrant for ex-prime minister Hassan Diab. The case now goes to trial before Lebanon's Judicial Council, while parliament must decide on former president Michel Aoun.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "lebanon",
+    "beirut"
+  ]
+}
