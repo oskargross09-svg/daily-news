@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "edition": "morning",
+  "category": "tech",
+  "source": "Reuters, Texas Public Radio",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "SpaceX catches both Starship stages in one flight",
+    "context": "A first for an orbital rocket, Reuters reports.",
+    "vo": "SpaceX has caught both stages of its Starship rocket in a single flight, a first for an orbital rocket, Reuters reports."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["United States of America"],
+      "bbox": [-101.5, 23.5, -92.5, 31.0],
+      "places": [
+        {"name": "Houston", "lat": 29.7604, "lon": -95.3698},
+        {"name": "Starbase", "lat": 25.9971, "lon": -97.1554, "main": true}
+      ],
+      "labels": [
+        {"name": "Mexico", "lat": 25.2, "lon": -100.2},
+        {"name": "Texas", "lat": 30.3, "lon": -99.0}
+      ],
+      "text": "Launched from *Starbase* in South Texas",
+      "vo": "The flight launched from SpaceX's Starbase site in South Texas. Starship is the most powerful rocket ever flown."
+    },
+    {
+      "type": "timeline",
+      "title": "How it happened",
+      "items": [
+        {"when": "Mon", "what": "Lift-off of flight 16"},
+        {"when": "+6 min", "what": "Booster caught by tower"},
+        {"when": "Orbit", "what": "24 Starlink satellites out"},
+        {"when": "Tue", "what": "Ship caught after 22 hours"}
+      ],
+      "vo": "It lifted off on Monday on its sixteenth test flight. Minutes later, the Super Heavy booster was caught by the tower's arms. In orbit, the ship released twenty-four Starlink satellites. On Tuesday, after twenty-two hours in space, the ship was caught too."
+    },
+    {
+      "type": "quote",
+      "quote": "Holy Grail of rocketry",
+      "who": "Elon Musk",
+      "role": "SpaceX CEO, on fully reusable rockets",
+      "vo": "Elon Musk calls a fully reusable rocket the holy grail of rocketry, because it could cut launch costs. NASA and SpaceX aim to land astronauts on the Moon in 2028, though analysts say that could slip."
+    }
+  ],
+  "title": "SpaceX catches both Starship stages in one flight, a first for an orbital rocket",
+  "caption": "SpaceX caught both the Super Heavy booster and the Starship upper stage at its Texas launch tower on the 16th test flight, the first full recovery of an orbital rocket in one mission. The ship spent about 22 hours in orbit and released 24 Starlink satellites. A fully reusable rocket could cut launch costs, and NASA and SpaceX aim to land astronauts on the Moon in 2028.",
+  "hashtags": ["tech", "news", "dailynews", "spacex", "starship"]
+}
