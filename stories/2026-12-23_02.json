@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, AFP",
+  "voice": "af_heart",
+  "say": {"Kyiv": "Keev", "Zaporizhzhia": "Zappa-reezh-ya"},
+  "headline": {
+    "text": "Russian strikes kill at least 10 before Christmas truce",
+    "context": "The US-brokered ceasefire is due to begin at 21:01 GMT.",
+    "vo": "Russian missile strikes have killed at least ten people across Ukraine, hours before a US-brokered Christmas ceasefire, Ukrainian officials say."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Ukraine"],
+      "bbox": [23.5, 43.5, 45.5, 53.0],
+      "places": [
+        {"name": "Kyiv", "lat": 50.4501, "lon": 30.5234},
+        {"name": "Zaporizhzhia", "lat": 47.8388, "lon": 35.1396, "main": true}
+      ],
+      "labels": [
+        {"name": "Russia", "lat": 51.8, "lon": 40.5},
+        {"name": "Black Sea", "lat": 43.4, "lon": 34.0}
+      ],
+      "text": ["At least 7 killed in *Zaporizhzhia*", "2 killed in *Kyiv*, power cut"],
+      "vo": "In the southern city of Zaporizhzhia, at least seven people were killed in an attack lasting about three hours. In Kyiv, ballistic missiles killed two people and injured around twenty. The mayor says power, heating and water were cut in parts of the capital."
+    },
+    {
+      "type": "stat",
+      "number": "852",
+      "label": "Ukrainian drones shot down overnight, Russia says",
+      "text": "Russia says it hit *military* targets",
+      "vo": "Russia's defence ministry says it struck military targets. It also says it shot down eight hundred and fifty-two Ukrainian drones overnight."
+    },
+    {
+      "type": "timeline",
+      "title": "The holiday truce",
+      "items": [
+        {"when": "21:01 GMT", "what": "Christmas truce due to begin"},
+        {"when": "48 hours", "what": "Strikes to pause, Russia says"},
+        {"when": "New Year", "what": "Second truce planned"},
+        {"when": "Jan 6-8", "what": "Orthodox Christmas truce"}
+      ],
+      "vo": "The first truce is due to begin at nine o'clock tonight, UK time. Russia says it will halt missile, drone and artillery fire for forty-eight hours. Another pause is planned over New Year. A third is set for Orthodox Christmas in January."
+    }
+  ],
+  "title": "Russian strikes kill at least 10 in Ukraine hours before a US-brokered Christmas truce",
+  "caption": "Russian missile strikes killed at least ten people in Ukraine, including seven in Zaporizhzhia and two in Kyiv, hours before a US-brokered Christmas ceasefire, Ukrainian officials say. Russia says it hit military targets. The 48-hour truce is due to start at 21:01 GMT, with further pauses planned for New Year and Orthodox Christmas.",
+  "hashtags": ["world", "news", "dailynews", "ukraine", "ceasefire"]
+}
