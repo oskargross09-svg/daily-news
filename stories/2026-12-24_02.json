@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-24",
+  "edition": "evening",
+  "category": "world",
+  "source": "AFP, Euronews",
+  "voice": "af_heart",
+  "say": {
+    "Gabán": "Gah-bahn",
+    "Ccama": "Kahma"
+  },
+  "headline": {
+    "text": "Mudslide in Peru kills at least 61 people",
+    "context": "60 people are still missing, officials say.",
+    "vo": "A mudslide in southeastern Peru has killed at least sixty-one people, civil defence officials say. Sixty more are still missing."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Peru"
+      ],
+      "bbox": [
+        -82.5,
+        -19.0,
+        -66.5,
+        -0.5
+      ],
+      "places": [
+        {
+          "name": "Lima",
+          "lat": -12.0464,
+          "lon": -77.0428
+        },
+        {
+          "name": "San Gabán",
+          "lat": -13.438,
+          "lon": -70.404,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "Brazil",
+          "lat": -9.0,
+          "lon": -68.5
+        },
+        {
+          "name": "Pacific",
+          "lat": -15.5,
+          "lon": -79.5
+        }
+      ],
+      "text": [
+        "Mudslide hit the *Interoceanic Highway*",
+        "*Two buses* were hit"
+      ],
+      "vo": "The mudslide struck late on Monday near San Gabán, in the Puno region, about fourteen hundred kilometres from Lima. It tore away about two kilometres of the highway linking Peru and Brazil. Two buses were hit, with many passengers travelling home for Christmas."
+    },
+    {
+      "type": "stat",
+      "number": "60",
+      "label": "people still missing, civil defence officials say",
+      "text": "Heavy rains linked to *El Niño*",
+      "vo": "Relatives are searching with picks and shovels, alongside more than fifty soldiers. Officials blame heavy rains linked to El Niño. It is the second deadly landslide in Peru in less than a week."
+    },
+    {
+      "type": "quote",
+      "quote": "The situation is very critical. Several rescue units are being mobilised.",
+      "who": "John Ccama",
+      "role": "Head of Puno's regional emergency centre",
+      "vo": "John Ccama, who heads the regional emergency centre, says the situation is very critical. President Keiko Fujimori has cancelled a trip to the United States to lead the response."
+    }
+  ],
+  "title": "Mudslide in southeastern Peru kills at least 61 people, 60 still missing",
+  "caption": "A mudslide linked to El Niño rains hit the Interoceanic Highway near San Gabán in Peru's Puno region late on Monday, killing at least 61 people, civil defence officials say. Two buses were hit and 60 people are still missing. Rescuers and relatives are searching the area, and President Keiko Fujimori has cancelled a US trip to lead the response.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "peru",
+    "landslide"
+  ]
+}
