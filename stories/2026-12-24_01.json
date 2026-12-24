@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-24",
+  "edition": "morning",
+  "category": "economy",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {
+    "Busan": "Boo-sahn",
+    "Xi": "Shee",
+    "Bessent": "Bessant"
+  },
+  "headline": {
+    "text": "US says trade truce with China extended to July",
+    "context": "Beijing has not yet confirmed the extension.",
+    "vo": "The US says its trade truce with China has been extended by six months, to July tenth, 2027. Beijing has not yet confirmed it."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "145%",
+      "label": "peak US tariff on Chinese goods in 2025, AP reports",
+      "text": "The truce keeps tariffs *low* on both sides",
+      "vo": "In 2025, US tariffs on Chinese imports rose as high as one hundred and forty-five percent. Under the truce, both sides keep tariffs low and ease export limits, including on Chinese rare earths."
+    },
+    {
+      "type": "timeline",
+      "title": "How the truce evolved",
+      "items": [
+        {
+          "when": "Oct 2025",
+          "what": "Truce agreed in Busan"
+        },
+        {
+          "when": "Jan 10",
+          "what": "Previous deadline"
+        },
+        {
+          "when": "Dec 23",
+          "what": "Six more months announced"
+        },
+        {
+          "when": "Jul 10",
+          "what": "New deadline in 2027"
+        }
+      ],
+      "vo": "Donald Trump and Xi Jinping agreed the truce in Busan in October 2025. It was later extended to January tenth. On Wednesday, Washington announced six more months. The new deadline is July tenth."
+    },
+    {
+      "type": "quote",
+      "quote": "avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries",
+      "who": "Scott Bessent",
+      "role": "US Treasury Secretary",
+      "vo": "Treasury Secretary Scott Bessent says it avoids unnecessary disruption to the economy. China has warned of countermeasures over a US bill limiting AI chip exports, which Trump has not yet signed."
+    }
+  ],
+  "title": "US says its trade truce with China is extended by six months, to July 2027",
+  "caption": "The US says its trade truce with China has been extended by six months, to July 10, 2027, keeping tariffs low and export limits eased, including on rare earths. Beijing has not yet confirmed the extension. China has warned of countermeasures over a US bill limiting AI chip exports, which President Trump has not yet signed.",
+  "hashtags": [
+    "economy",
+    "news",
+    "dailynews",
+    "china",
+    "tariffs"
+  ]
+}
