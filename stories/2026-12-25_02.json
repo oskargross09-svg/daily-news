@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-25",
+  "edition": "evening",
+  "category": "world",
+  "source": "Vatican News, NPR",
+  "voice": "af_heart",
+  "say": {"Urbi": "Urbee", "Orbi": "Orbee"},
+  "headline": {
+    "text": "Pope Leo calls for an awakening of conscience",
+    "context": "His Christmas message names Ukraine, Gaza and Sudan.",
+    "vo": "In his Christmas Day message, Pope Leo the Fourteenth has called on the world to wake up to the suffering caused by war. He spoke from the balcony of St Peter's Basilica."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Ukraine", "Palestine", "Sudan"],
+      "bbox": [4.0, 8.0, 46.0, 54.0],
+      "places": [
+        {"name": "Vatican", "lat": 41.9022, "lon": 12.4539, "main": true},
+        {"name": "Kyiv", "lat": 50.4501, "lon": 30.5234},
+        {"name": "Gaza", "lat": 31.5017, "lon": 34.4668},
+        {"name": "Khartoum", "lat": 15.5007, "lon": 32.5599}
+      ],
+      "text": "Pope focused on *children* living through war",
+      "vo": "In the traditional Urbi et Orbi blessing, he spoke of the darkness and cold faced by children in Ukraine, where civilian casualties keep rising. He said the plight of children in Gaza had been made worse by too little aid and months of rain."
+    },
+    {
+      "type": "quote",
+      "quote": "Let us wake up, let us rise, and let us recover our awareness of what it means to be human",
+      "who": "Pope Leo XIV",
+      "role": "Christmas message, Vatican",
+      "vo": "In Sudan, he said, a seemingly endless war has left millions without food or medicine. He urged people to remember what it means to be human."
+    },
+    {
+      "type": "statement",
+      "text": "His *second* Christmas as pope",
+      "vo": "It is his second Christmas since he was elected in May 2025. He closed by praying for peace in families, countries and the whole world."
+    }
+  ],
+  "title": "Pope Leo calls for an awakening of conscience in his Christmas message",
+  "caption": "In his Christmas Day Urbi et Orbi message from St Peter's Basilica, Pope Leo XIV urged the world to wake up to the suffering caused by war. He spoke of children in Ukraine, Gaza and Sudan facing cold, hunger and a lack of aid. It is his second Christmas as pope.",
+  "hashtags": ["world", "news", "dailynews", "pope", "christmas"]
+}
