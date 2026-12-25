@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-25",
+  "edition": "morning",
+  "category": "tech",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "Dutch court orders Meta to stop selling smart glasses",
+    "context": "Judges cite the risk of people being filmed unknowingly.",
+    "vo": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands, with immediate effect. Judges said the glasses make it too easy to film people without them noticing."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Netherlands"],
+      "bbox": [2.8, 50.6, 7.6, 53.7],
+      "places": [
+        {"name": "Amsterdam", "lat": 52.3676, "lon": 4.9041, "main": true}
+      ],
+      "text": "Interim ruling by the *Amsterdam* District Court",
+      "vo": "The interim ruling came from the Amsterdam District Court on Thursday, in a case brought by the Dutch consumer association and two digital rights groups. Meta is also barred from using recordings of people living in the Netherlands to train its AI."
+    },
+    {
+      "type": "stat",
+      "number": "€100k",
+      "label": "daily penalty from January 18 if Meta does not comply",
+      "text": "Fines are capped at *€10 million*",
+      "vo": "If Meta does not comply, it faces fines of one hundred thousand euros a day from January eighteenth, up to ten million euros. The court said the recording light is not reliable enough to warn people."
+    },
+    {
+      "type": "quote",
+      "quote": "an incorrect assessment of how our products and privacy protections work",
+      "who": "Meta",
+      "role": "Company statement",
+      "vo": "Meta says it will appeal, calling the ruling an incorrect assessment of how its products and privacy protections work."
+    }
+  ],
+  "title": "Dutch court orders Meta to stop selling its smart glasses in the Netherlands",
+  "caption": "An Amsterdam court has ordered Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands, saying they make it too easy to film people without their knowledge. Meta is also barred from using recordings of people in the Netherlands to train AI, and faces fines of 100,000 euros a day from January 18 if it does not comply. Meta says it will appeal.",
+  "hashtags": [
+    "tech",
+    "news",
+    "dailynews",
+    "meta",
+    "privacy"
+  ]
+}
