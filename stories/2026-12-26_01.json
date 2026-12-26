@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-26",
+  "edition": "morning",
+  "category": "world",
+  "source": "AFP, Kyiv Independent",
+  "voice": "af_heart",
+  "say": {
+    "Kyiv": "Keev",
+    "Putin": "Pootin"
+  },
+  "headline": {
+    "text": "Russia strikes Kyiv as Christmas truce ends",
+    "context": "Missiles hit the capital about an hour after it expired.",
+    "vo": "Russia has fired ballistic missiles at Kyiv, about an hour after a forty-eight-hour Christmas ceasefire ended, Ukrainian officials say."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Ukraine"
+      ],
+      "bbox": [
+        23.5,
+        43.5,
+        45.5,
+        53.0
+      ],
+      "places": [
+        {
+          "name": "Kyiv",
+          "lat": 50.4501,
+          "lon": 30.5234,
+          "main": true
+        },
+        {
+          "name": "Donetsk",
+          "lat": 48.0159,
+          "lon": 37.8028
+        }
+      ],
+      "labels": [
+        {
+          "name": "Russia",
+          "lat": 51.8,
+          "lon": 40.5
+        },
+        {
+          "name": "Black Sea",
+          "lat": 43.4,
+          "lon": 34.0
+        }
+      ],
+      "text": [
+        "Missiles hit *Kyiv* after midnight",
+        "An *infrastructure* site was hit"
+      ],
+      "vo": "The US-brokered truce ran out at eleven at night, Kyiv time. Shortly after midnight, explosions were heard in the capital, and the mayor told residents to stay in shelters. Officials say an infrastructure facility was hit."
+    },
+    {
+      "type": "stat",
+      "number": "3,210",
+      "label": "truce violations by Ukraine, Russia claims",
+      "text": "Both sides report *breaches*",
+      "vo": "During the pause, both sides accused each other of violations. Russia says Ukraine broke the truce more than three thousand times, mostly with drones. Ukraine says Russian attacks killed two people in the Donetsk region."
+    },
+    {
+      "type": "quote",
+      "quote": "A unique opportunity to move towards a more permanent peace",
+      "who": "European leaders",
+      "role": "Joint statement on the truce",
+      "vo": "European leaders and Ukraine had urged that the truce be extended. The Kremlin said President Putin had received no concrete proposals to do so. Two more short truces are planned, for New Year and Orthodox Christmas."
+    }
+  ],
+  "title": "Russia strikes Kyiv with missiles an hour after the Christmas truce ends",
+  "caption": "Russia fired ballistic missiles at Kyiv shortly after a 48-hour US-brokered Christmas ceasefire expired, Ukrainian officials say, and an infrastructure facility was hit. During the pause, both sides accused each other of thousands of violations. Two more short truces are planned for New Year and Orthodox Christmas.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "ukraine",
+    "ceasefire"
+  ]
+}
