@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-26",
+  "edition": "evening",
+  "category": "world",
+  "source": "Reuters, ABC News",
+  "voice": "af_heart",
+  "say": {
+    "Díaz-Canel": "Dee-ahs Kah-nel",
+    "Covarrubias": "Kovaroobee-as"
+  },
+  "headline": {
+    "text": "US warship seen off Cuba as Trump weighs action",
+    "context": "Trump says he will decide within weeks.",
+    "vo": "A US Navy warship has been filmed off the coast of Cuba, as President Trump says he will decide in the next couple of weeks whether military action is necessary."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Cuba"],
+      "bbox": [-85.0, 18.0, -69.5, 25.5],
+      "places": [
+        {"name": "Havana", "lat": 23.1136, "lon": -82.3666},
+        {"name": "Covarrubias", "lat": 21.3353, "lon": -76.7440, "main": true},
+        {"name": "Guantanamo", "lat": 19.9036, "lon": -75.0967}
+      ],
+      "labels": [
+        {"name": "Florida", "lat": 25.2, "lon": -81.0},
+        {"name": "Caribbean Sea", "lat": 19.0, "lon": -80.5}
+      ],
+      "text": [
+        "Filmed from a *cruise ship*",
+        "A floating base for *helicopters*"
+      ],
+      "vo": "Cruise ship passengers filmed the USS Hershel Woody Williams on Christmas Eve, off Cuba's north-east coast. Reuters says it verified the video. The ship is a floating base for helicopters and special operations."
+    },
+    {
+      "type": "stat",
+      "number": "12 km",
+      "label": "from the Cuban coast, Reuters reports",
+      "text": "The US military calls it *training*",
+      "vo": "It was about twelve kilometres from the shore. The US military says it is holding maritime and amphibious training in the Caribbean. Washington has cut off fuel supplies to Cuba, deepening an economic crisis."
+    },
+    {
+      "type": "quote",
+      "quote": "We have achieved high levels of combat readiness, but we must continue to step up our preparedness",
+      "who": "Miguel Díaz-Canel",
+      "role": "President of Cuba",
+      "vo": "Cuba's president says the island is ready to defend itself, but is also willing to talk. Trinidad and Tobago has pulled its diplomats out of Havana, and China has urged the US to stop its threats."
+    }
+  ],
+  "title": "US warship filmed off Cuba as Trump says he will decide on military action within weeks",
+  "caption": "A US Navy expeditionary sea base was filmed about 12 km off Cuba's north-east coast on Christmas Eve, in a video verified by Reuters. The US military says it is holding training exercises in the Caribbean, while President Trump says he will decide within weeks whether military action is necessary. Cuba says it is on high combat readiness but open to talks.",
+  "hashtags": ["world", "news", "dailynews", "cuba", "usa"]
+}
