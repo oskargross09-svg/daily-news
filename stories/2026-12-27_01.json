@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-27",
+  "edition": "morning",
+  "category": "world",
+  "source": "Reuters, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Houthis": "Hoothees",
+    "Houthi": "Hoothee",
+    "Riyadh": "Reeyad",
+    "Taiz": "Tah-iz",
+    "al-Arous": "al-Aroos"
+  },
+  "headline": {
+    "text": "Houthi missile debris kills two in Riyadh",
+    "context": "24 people were injured, Saudi officials say.",
+    "vo": "Debris from an intercepted Houthi missile has killed two women in the Saudi capital, Riyadh, Saudi Civil Defence says. Twenty-four people were injured."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": ["Saudi Arabia", "Yemen"],
+      "bbox": [36.5, 11.5, 54.0, 28.0],
+      "places": [
+        {"name": "Riyadh", "lat": 24.7136, "lon": 46.6753, "main": true},
+        {"name": "Sanaa", "lat": 15.3694, "lon": 44.191},
+        {"name": "Taiz", "lat": 13.5795, "lon": 44.0209}
+      ],
+      "labels": [
+        {"name": "Red Sea", "lat": 20.3, "lon": 38.9}
+      ],
+      "text": "First deadly attack on Riyadh *since October*",
+      "vo": "The Saudi-led coalition says it destroyed a Houthi cruise missile aimed at the Riyadh region. The two women killed were from Egypt and Syria. It is the first deadly attack on the capital since October."
+    },
+    {
+      "type": "stat",
+      "number": "7",
+      "label": "civilians killed at a school in Taiz, Yemen's government says",
+      "text": "The Houthis have *not commented*",
+      "vo": "In Yemen, the government says a Houthi drone hit a school sheltering displaced families in the city of Taiz, killing seven civilians and wounding sixty. Medical workers confirmed the deaths to Reuters. The Houthis have not commented."
+    },
+    {
+      "type": "statement",
+      "text": "Houthis say they took a peak *overlooking Taiz*",
+      "vo": "This week, the Houthis said they had captured Mount al-Arous, a height overlooking Taiz, a city they have besieged for months. Strikes between Saudi Arabia and the Houthis have intensified in recent months."
+    }
+  ],
+  "title": "Houthi missile debris kills two women in Riyadh, 24 injured, Saudi officials say",
+  "caption": "Debris from an intercepted Houthi cruise missile killed two women, from Egypt and Syria, and injured 24 people in Riyadh on Saturday, Saudi Civil Defence says. It is the first deadly attack on the Saudi capital since October. In Yemen, the government says a Houthi drone killed seven civilians at a school sheltering displaced families in Taiz, as fighting between the Houthis and the Saudi-led coalition intensifies.",
+  "hashtags": ["world", "news", "dailynews", "saudiarabia", "yemen"]
+}
