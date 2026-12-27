@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-27",
+  "edition": "evening",
+  "category": "politics",
+  "source": "AP, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Vucic's": "Voochich's",
+    "Vucic": "Voochich",
+    "Saicic": "Sah-eechich",
+    "Dacic": "Dahchich",
+    "Karic": "Kahrich",
+    "Bogoljub": "Bogolyoob",
+    "Radomir": "Rahdomeer",
+    "Ivica": "Eeveetsa"
+  },
+  "headline": {
+    "text": "Serbia votes for a new president",
+    "context": "Polls close at 20:00 local time; a run-off is possible.",
+    "vo": "Serbia is electing a new president today, two months after a student-led movement won parliament, ending years of rule by Aleksandar Vucic's party."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Serbia"
+      ],
+      "bbox": [
+        17.5,
+        41.6,
+        23.6,
+        46.6
+      ],
+      "places": [
+        {
+          "name": "Belgrade",
+          "lat": 44.8125,
+          "lon": 20.4612,
+          "main": true
+        },
+        {
+          "name": "Novi Sad",
+          "lat": 45.2671,
+          "lon": 19.8335
+        },
+        {
+          "name": "Nis",
+          "lat": 43.3209,
+          "lon": 21.8958
+        }
+      ],
+      "text": "Three candidates, *6.4 million* voters",
+      "vo": "Over six point four million people can vote. The front-runner is Radomir Saicic, a chemistry professor backed by the students. He faces Ivica Dacic and Bogoljub Karic."
+    },
+    {
+      "type": "timeline",
+      "title": "How we got here",
+      "items": [
+        {
+          "when": "Nov 2024",
+          "what": "Student-led protests begin"
+        },
+        {
+          "when": "Sep 2026",
+          "what": "Vucic quits as president"
+        },
+        {
+          "when": "25 Oct",
+          "what": "Students win parliament vote"
+        },
+        {
+          "when": "Today",
+          "what": "Vucic's party boycotts vote"
+        }
+      ],
+      "vo": "Student-led protests began in November 2024. In September, Vucic quit as president. In October, the Student List won a majority in parliament. Now his party is boycotting this vote."
+    },
+    {
+      "type": "stat",
+      "number": "20",
+      "label": "deaths in factory blasts near Belgrade on 12 December",
+      "text": "Moscow *denies* any involvement",
+      "vo": "The vote follows blasts at an explosives factory near Belgrade that killed at least twenty people. US officials suspect Russian sabotage, AP reports. Moscow denies it. A run-off follows if no one wins over half the vote."
+    }
+  ],
+  "title": "Serbia votes for a new president after student-led movement wins parliament",
+  "caption": "Serbia is voting for a new president, two months after a student-led movement won the October parliamentary election and ended years of rule by Aleksandar Vucic's party, which is boycotting this vote. Student-backed chemistry professor Radomir Saicic is seen as the front-runner against Ivica Dacic and Bogoljub Karic. The vote comes after factory blasts near Belgrade killed at least 20 people on 12 December. If no candidate wins more than half the vote, a run-off will follow.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "serbia",
+    "election"
+  ]
+}
