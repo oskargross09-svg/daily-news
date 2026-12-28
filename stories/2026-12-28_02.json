@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-28",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {
+    "Diaz-Canel": "Dee-ahs Kah-nel"
+  },
+  "headline": {
+    "text": "US strikes military site in Havana",
+    "context": "Cuba calls the attack completely unjustified.",
+    "vo": "The United States has carried out a military strike on Cuba's capital, Havana. President Trump says it destroyed a military facility and naval shipyard where Cuba was building attack drones."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Cuba"
+      ],
+      "bbox": [
+        -86.5,
+        19.0,
+        -73.5,
+        26.8
+      ],
+      "places": [
+        {
+          "name": "Havana",
+          "lat": 23.1136,
+          "lon": -82.3666,
+          "main": true
+        },
+        {
+          "name": "Key West",
+          "lat": 24.5551,
+          "lon": -81.78
+        },
+        {
+          "name": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918
+        }
+      ],
+      "text": "Target: a naval shipyard in the *Port of Havana*",
+      "vo": "Trump says F-35 jets dropped thirty-two guided bombs on the Port of Havana, hitting a drone and missile programme. Cuba denies having any offensive weapons."
+    },
+    {
+      "type": "stat",
+      "number": "1",
+      "label": "person injured, Cuba's president says",
+      "text": "Díaz-Canel: attack *completely unjustified*",
+      "vo": "Cuban President Miguel Diaz-Canel says one person was injured. He called the attack limited but completely unjustified, and said Cuba will respond forcefully to any aggression."
+    },
+    {
+      "type": "quote",
+      "quote": "A much more powerful and severe attack will be thrust upon them.",
+      "who": "Donald Trump",
+      "role": "President of the United States",
+      "vo": "Trump warned that any offensive move by Cuba would bring a much more powerful attack, but says Cuba is now ready to talk. AP calls it the most direct US clash with Cuba since the Bay of Pigs invasion in 1961."
+    }
+  ],
+  "title": "US strikes military site in Havana, Cuba calls attack unjustified",
+  "caption": "The United States struck a military facility and naval shipyard in the Port of Havana early on Monday. President Trump says the site was used to build attack drones that could threaten the US, and warned Cuba against retaliation. Cuban President Miguel Díaz-Canel says one person was injured and called the attack completely unjustified. Trump says Cuba is now ready to talk.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "cuba",
+    "usa"
+  ]
+}
