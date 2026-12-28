@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-28",
+  "edition": "morning",
+  "category": "politics",
+  "source": "AP, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Vucic's": "Voochich's",
+    "Saicic": "Sah-eechich",
+    "Dacic": "Dahchich",
+    "Soskic": "Shoshkich",
+    "Radomir": "Rahdomeer",
+    "Ivica": "Eeveetsa",
+    "Dejan": "Deyan"
+  },
+  "headline": {
+    "text": "Student-backed professor wins Serbian presidency",
+    "context": "Preliminary results give Radomir Saicic over 80%.",
+    "vo": "Serbia has a new president-elect. Chemistry professor Radomir Saicic, backed by the student-led movement, won Sunday's election by a landslide, preliminary results show, avoiding a run-off."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "33%",
+      "label": "estimated turnout, down from almost 70% in October",
+      "text": "Ivica Dacic second with about *9%*",
+      "vo": "A partial official count gives Saicic over eighty percent. Ivica Dacic came second with about nine percent. Turnout was only about a third, monitors say, as Aleksandar Vucic's party boycotted the vote."
+    },
+    {
+      "type": "quote",
+      "quote": "We want a Serbia that other countries will look up to.",
+      "who": "Radomir Saicic",
+      "role": "President-elect of Serbia",
+      "vo": "Saicic, sixty-five, is a political newcomer. He backs reforms for EU membership but opposes sanctions on Russia, AP reports. He said he wants a Serbia that other countries will look up to."
+    },
+    {
+      "type": "statement",
+      "text": "New government not expected before *mid-January*",
+      "vo": "Official results are still being counted. The students' pick for prime minister, former central bank governor Dejan Soskic, is not expected to take office before mid-January."
+    }
+  ],
+  "title": "Student-backed professor Radomir Saicic wins Serbia's presidential election",
+  "caption": "Chemistry professor Radomir Saicic, backed by Serbia's student-led movement, won Sunday's presidential election with more than 80% of the vote, according to preliminary results, avoiding a run-off. Turnout was only about a third of voters, as Aleksandar Vucic's party boycotted the vote. Official results are still being counted, and a new government under prime minister-designate Dejan Soskic is not expected before mid-January.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "serbia",
+    "election"
+  ]
+}
