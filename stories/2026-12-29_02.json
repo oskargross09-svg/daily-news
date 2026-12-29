@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-29",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, Al Jazeera",
+  "voice": "af_heart",
+  "say": {
+    "Arakhamia": "Arrahahmia",
+    "Zelensky": "Zelensky",
+    "Kyiv": "Keev"
+  },
+  "headline": {
+    "text": "Russia and Ukraine agree to swap 1,400 prisoners",
+    "context": "The exchange starts Wednesday, before a New Year truce.",
+    "vo": "Russia and Ukraine have agreed to swap seven hundred prisoners of war each, officials on both sides say. The exchange is due to start on Wednesday."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "700",
+      "label": "prisoners to be freed by each side",
+      "text": "Deal confirmed by *both sides*",
+      "vo": "Ukrainian negotiator Davyd Arakhamia announced the deal, and Kremlin aide Vladimir Medinsky confirmed it. It follows the largest exchange of the war in mid-December, when more than two thousand prisoners were freed."
+    },
+    {
+      "type": "timeline",
+      "title": "What comes next",
+      "items": [
+        {"when": "Wed", "what": "Prisoner exchange begins"},
+        {"when": "Dec 31", "what": "New Year truce begins"},
+        {"when": "Jan 6", "what": "Orthodox Christmas truce"}
+      ],
+      "note": "Pauses agreed in US-led talks",
+      "vo": "The swap is set to begin on Wednesday. A New Year ceasefire is planned from December thirty-first to January second. Another pause is planned for Orthodox Christmas, from January sixth to eighth."
+    },
+    {
+      "type": "quote",
+      "quote": "Another 700 heroes will be able to celebrate the New Year at home.",
+      "who": "Davyd Arakhamia",
+      "role": "Ukrainian negotiator",
+      "vo": "Arakhamia said the freed soldiers will spend New Year at home. But President Zelensky warns that Russia is preparing a massive strike before the truce, with around seventy missiles."
+    }
+  ],
+  "title": "Russia and Ukraine agree to swap 1,400 prisoners before New Year truce",
+  "caption": "Russia and Ukraine have agreed to exchange 700 prisoners of war each, with the swap due to start on Wednesday, officials on both sides say. It comes ahead of a New Year ceasefire planned from December 31 to January 2. President Zelensky warns Russia is preparing a massive missile strike before the truce.",
+  "hashtags": ["world", "news", "dailynews", "ukraine", "russia"]
+}
