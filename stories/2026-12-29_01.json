@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-29",
+  "edition": "morning",
+  "category": "world",
+  "source": "AP, Al Jazeera",
+  "voice": "af_heart",
+  "say": {
+    "Guterres": "Gooterresh"
+  },
+  "headline": {
+    "text": "Cuba cuts diplomatic ties with the US",
+    "context": "US diplomats are ordered to leave the island.",
+    "vo": "Cuba has cut diplomatic ties with the United States, hours after a US air strike on Havana. Foreign Minister Bruno Rodriguez announced the move at a press conference on Monday."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Cuba"
+      ],
+      "bbox": [
+        -86.5,
+        19.0,
+        -73.5,
+        26.8
+      ],
+      "places": [
+        {
+          "name": "Havana",
+          "lat": 23.1136,
+          "lon": -82.3666,
+          "main": true
+        },
+        {
+          "name": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918
+        }
+      ],
+      "text": [
+        "US diplomats ordered to *leave Cuba*",
+        "Deportation flights from the US *suspended*"
+      ],
+      "vo": "Cuba says all American diplomats must leave the country. It will also stop accepting US flights that return Cuban migrants. The two countries had restored formal relations in 2015."
+    },
+    {
+      "type": "timeline",
+      "title": "How it happened",
+      "items": [
+        {
+          "when": "Mon",
+          "what": "US jets strike Havana port"
+        },
+        {
+          "when": "Mon",
+          "what": "Cuba cuts diplomatic ties"
+        },
+        {
+          "when": "Today",
+          "what": "UN Security Council meets"
+        }
+      ],
+      "note": "Emergency meeting at 15:00 GMT",
+      "vo": "Early on Monday, US jets bombed a naval shipyard in the Port of Havana. Hours later, Cuba announced it was cutting ties. Today, the UN Security Council holds an emergency meeting, requested by Russia and China."
+    },
+    {
+      "type": "quote",
+      "quote": "Phase one, we start right now, but phase one is not the end.",
+      "who": "Donald Trump",
+      "role": "President of the United States",
+      "vo": "President Trump called the strike phase one, saying the US will talk briefly, then act. UN chief Antonio Guterres says it broke international law, and urged maximum restraint."
+    }
+  ],
+  "title": "Cuba cuts diplomatic ties with the US after Havana strike",
+  "caption": "Cuba has severed diplomatic relations with the United States, hours after a US air strike on a naval shipyard in Havana. Foreign Minister Bruno Rodríguez said American diplomats must leave and flights returning Cuban migrants are suspended. President Trump called the strike phase one, and the UN Security Council holds an emergency meeting today.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "cuba",
+    "usa"
+  ]
+}
