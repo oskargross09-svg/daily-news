@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-30",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, Reuters",
+  "voice": "af_heart",
+  "say": {
+    "Kyiv": "Keev"
+  },
+  "headline": {
+    "text": "Russia strikes Ukraine as prisoner swap begins",
+    "context": "Each side is due to free 700 prisoners by Thursday.",
+    "vo": "Russia has launched a major overnight attack on Ukraine, just hours before the two sides began the final stage of their largest prisoner swap of the war."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "55",
+      "label": "missiles fired overnight, Zelensky says",
+      "text": "Plus nearly *350* drones",
+      "vo": "President Zelensky says Russia fired about fifty-five missiles and nearly three hundred and fifty drones overnight. He says they targeted energy, heating and water systems across the country."
+    },
+    {
+      "type": "map",
+      "focus": ["Ukraine", "Belarus"],
+      "bbox": [22.0, 44.0, 41.0, 56.5],
+      "places": [
+        {"name": "Kyiv", "lat": 50.4501, "lon": 30.5234},
+        {"name": "Gomel", "lat": 52.4345, "lon": 30.9754, "main": true}
+      ],
+      "text": ["Swap underway near *Gomel*, Belarus", "*700* prisoners from each side"],
+      "vo": "The exchange began on Wednesday near Gomel in Belarus, Belarusian and Russian state media report. Seven hundred prisoners from each side are due to be freed by Thursday. It is the final stage of a deal reached with US mediation."
+    },
+    {
+      "type": "statement",
+      "text": "A short New Year *truce* is due next",
+      "vo": "Zelensky said attacks like this take away any real meaning from diplomacy, and warned of more missile threats during the day. A short New Year truce is due to begin on Thursday."
+    }
+  ],
+  "title": "Russia launches major strike on Ukraine as largest prisoner swap of the war begins",
+  "caption": "Russia fired about 55 missiles and nearly 350 drones at Ukraine's energy, heating and water infrastructure overnight, President Zelensky says. Hours later, the two sides began the final stage of their largest prisoner exchange of the war, with 700 prisoners from each side due to be freed in Belarus by Thursday. A short New Year truce is due to start on Thursday.",
+  "hashtags": ["world", "news", "dailynews", "ukraine", "russia"]
+}
