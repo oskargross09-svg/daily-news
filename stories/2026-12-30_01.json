@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-30",
+  "edition": "morning",
+  "category": "world",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {
+    "Guterres": "Gooterresh",
+    "MacIntosh": "Mackintosh"
+  },
+  "headline": {
+    "text": "Britain and France refuse to back US strike on Cuba",
+    "context": "The UN Security Council met but took no action.",
+    "vo": "Britain and France have refused to back the US air strike on Cuba. At an emergency UN Security Council meeting, Washington faced wide criticism, but the council took no action."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Cuba"
+      ],
+      "bbox": [
+        -86.5,
+        19.0,
+        -73.5,
+        26.8
+      ],
+      "places": [
+        {
+          "name": "Havana",
+          "lat": 23.1136,
+          "lon": -82.3666,
+          "main": true
+        },
+        {
+          "name": "Key West",
+          "lat": 24.5551,
+          "lon": -81.78
+        }
+      ],
+      "text": "US strike hit a naval shipyard in *Havana*",
+      "vo": "The US struck a naval shipyard in Havana on Monday. Washington says it targeted a missile and drone threat. Cuba denies having such weapons, and the US has shown no evidence."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Britain and France: *no support*",
+        "China and Russia *condemn* the strike"
+      ],
+      "vo": "Britain and France, both close US allies, said they could not back the action. France said it broke international law. China and Russia condemned the strike, as did UN chief Antonio Guterres."
+    },
+    {
+      "type": "quote",
+      "quote": "Cuba's issues are not going to be solved militarily.",
+      "who": "Sarah MacIntosh",
+      "role": "UK ambassador to the UN",
+      "vo": "Britain's ambassador said the UK had seen no evidence to justify the strike. US ambassador Mike Waltz said President Trump acted to protect the American homeland. The US holds a veto on the council."
+    }
+  ],
+  "title": "Britain and France refuse to back US strike on Cuba at UN Security Council",
+  "caption": "Britain and France declined to support Monday's US strike on a naval shipyard in Havana at an emergency UN Security Council meeting, while China and Russia condemned it. The US says it targeted a missile and drone threat; Cuba denies having such weapons. The council took no action, as the US holds a veto.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "cuba",
+    "unitednations"
+  ]
+}
