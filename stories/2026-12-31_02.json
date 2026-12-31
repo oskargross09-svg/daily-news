@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-31",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, AFP",
+  "voice": "af_heart",
+  "say": {
+    "Erzurum": "Air-zoo-room",
+    "Tortum": "Tor-toom",
+    "Diyarbakir": "Dee-yar-bakur",
+    "Tbilisi": "Tuh-bill-ee-see",
+    "Barus": "Bah-rooss"
+  },
+  "headline": {
+    "text": "Bus crash in eastern Turkey kills at least 23",
+    "context": "The tour bus was heading to Georgia for New Year.",
+    "vo": "A tour bus has plunged off an icy highway in eastern Turkey, killing at least twenty-three people, the interior minister says. Twenty-five others were injured."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Turkey",
+        "Georgia"
+      ],
+      "bbox": [
+        37.0,
+        36.6,
+        46.5,
+        43.2
+      ],
+      "places": [
+        {
+          "name": "Diyarbakir",
+          "lat": 37.9144,
+          "lon": 40.2306
+        },
+        {
+          "name": "Erzurum",
+          "lat": 39.9043,
+          "lon": 41.2679,
+          "main": true
+        },
+        {
+          "name": "Tbilisi",
+          "lat": 41.7151,
+          "lon": 44.8271
+        }
+      ],
+      "route": [
+        "Diyarbakir",
+        "Erzurum",
+        "Tbilisi"
+      ],
+      "labels": [
+        {
+          "name": "Black Sea",
+          "lat": 42.3,
+          "lon": 38.6
+        },
+        {
+          "name": "Iran",
+          "lat": 38.3,
+          "lon": 45.4
+        }
+      ],
+      "text": "Bus fell about *50 metres* into a ravine",
+      "vo": "The bus was one of seven travelling from Diyarbakir to Tbilisi in Georgia, carrying tourists to celebrate New Year. On the Erzurum to Tortum road, it left the highway and fell about fifty metres into a snowy ravine."
+    },
+    {
+      "type": "timeline",
+      "title": "How it happened",
+      "items": [
+        {
+          "when": "02:24",
+          "what": "Bus leaves the icy road"
+        },
+        {
+          "when": "+25 min",
+          "what": "Rescue teams reach the scene"
+        },
+        {
+          "when": "Later",
+          "what": "Three more die in hospital"
+        }
+      ],
+      "note": "Local time, Thursday",
+      "vo": "The crash happened at about twenty-four minutes past two in the morning. Emergency teams arrived within twenty-five minutes, state broadcaster TRT reports. Twenty people died at the scene and three more in hospital, the governor says."
+    },
+    {
+      "type": "quote",
+      "quote": "This is a truly tragic accident.",
+      "who": "Aydin Barus",
+      "role": "Governor of Erzurum province",
+      "vo": "Governor Aydin Barus blamed black ice and driving that did not suit the road and weather conditions. One of the injured is in critical condition."
+    }
+  ],
+  "title": "Tour bus crash on icy road in eastern Turkey kills at least 23 people",
+  "caption": "A tour bus carrying 48 people from Diyarbakir to Tbilisi for New Year plunged about 50 metres off an icy highway near Erzurum in eastern Turkey early on Thursday. At least 23 people were killed and 25 injured, Turkey's interior minister says. The governor blamed black ice and driving unsuited to the conditions.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "turkey",
+    "buscrash"
+  ]
+}
