@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-31",
+  "edition": "morning",
+  "category": "politics",
+  "source": "Reuters, PTI",
+  "voice": "af_heart",
+  "say": {
+    "Hasina": "Ha-seena",
+    "Benapole": "Benna-pole",
+    "Salahuddin": "Salah-uddeen"
+  },
+  "headline": {
+    "text": "Bangladesh sends in army after Hasina's failed return",
+    "context": "At least 17 people were killed in clashes on Monday.",
+    "vo": "Bangladesh has launched a nationwide security operation, with the army deployed, after former prime minister Sheikh Hasina failed to return home from India."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Bangladesh"
+      ],
+      "bbox": [
+        87.8,
+        20.9,
+        93.0,
+        26.8
+      ],
+      "places": [
+        {
+          "name": "Dhaka",
+          "lat": 23.8103,
+          "lon": 90.4125
+        },
+        {
+          "name": "Benapole",
+          "lat": 23.0425,
+          "lon": 88.8935,
+          "main": true
+        }
+      ],
+      "labels": [
+        {
+          "name": "India",
+          "lat": 24.6,
+          "lon": 88.1
+        },
+        {
+          "name": "Bay of Bengal",
+          "lat": 21.4,
+          "lon": 90.2
+        }
+      ],
+      "text": "Hasina turned back at the *Benapole* border",
+      "vo": "On Monday, Hasina tried to cross the border at Benapole. Indian security forces escorted her back as crowds approached from the Bangladeshi side, Reuters reports."
+    },
+    {
+      "type": "stat",
+      "number": "17",
+      "label": "people killed in clashes on Monday, Reuters reports",
+      "text": "Nearly *200* people injured",
+      "vo": "At least seventeen people were killed and nearly two hundred injured in clashes across the country that day. Offices of her party, the banned Awami League, were attacked and set on fire, local media report."
+    },
+    {
+      "type": "quote",
+      "quote": "A nationwide joint operation to uproot terrorism will continue from this very moment.",
+      "who": "Salahuddin Ahmed",
+      "role": "Home Minister of Bangladesh",
+      "vo": "The home minister says troops, police and border guards will seize weapons and arrest those behind the violence. Hasina was sentenced to death in absentia last year over a deadly crackdown, which she denies ordering. Bangladesh wants India to extradite her."
+    }
+  ],
+  "title": "Bangladesh deploys army after Sheikh Hasina's failed return from India",
+  "caption": "Bangladesh has launched a nationwide security operation with the army, police and border guards after former prime minister Sheikh Hasina was turned back at the Indian border on Monday. At least 17 people were killed and nearly 200 injured in clashes that day, Reuters reports. Bangladesh is seeking Hasina's extradition from India, where she has lived since 2024.",
+  "hashtags": [
+    "politics",
+    "news",
+    "dailynews",
+    "bangladesh",
+    "hasina"
+  ]
+}
