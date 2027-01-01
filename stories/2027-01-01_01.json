@@ -1,0 +1,86 @@
+{
+  "date": "2027-01-01",
+  "edition": "morning",
+  "category": "world",
+  "source": "Reuters, AP",
+  "voice": "af_heart",
+  "say": {
+    "Araghchi": "Ah-rahk-chee",
+    "Hormuz": "Hor-mooz"
+  },
+  "headline": {
+    "text": "Iran says it is ready for war as Trump weighs strikes",
+    "context": "Qatar and Oman are holding new talks to ease tensions.",
+    "vo": "Iran says it is ready for a return to full-scale war, as President Trump weighs resuming US strikes. Trump says no decision has been made yet."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Iran"
+      ],
+      "bbox": [
+        46.0,
+        20.5,
+        67.5,
+        40.0
+      ],
+      "places": [
+        {
+          "name": "Tehran",
+          "lat": 35.6892,
+          "lon": 51.389
+        },
+        {
+          "name": "Strait of Hormuz",
+          "lat": 26.57,
+          "lon": 56.25,
+          "main": true
+        },
+        {
+          "name": "Doha",
+          "lat": 25.2854,
+          "lon": 51.531
+        },
+        {
+          "name": "Muscat",
+          "lat": 23.588,
+          "lon": 58.3829
+        }
+      ],
+      "labels": [
+        {
+          "name": "Persian Gulf",
+          "lat": 28.3,
+          "lon": 50.2
+        }
+      ],
+      "text": "About *a fifth* of traded oil and gas passes here",
+      "vo": "The war began in late February with US and Israeli strikes on Iran. The US is blockading Iranian ports, and attacks on shipping continue in the Strait of Hormuz. In peacetime, about a fifth of the world's traded oil and gas passes through it."
+    },
+    {
+      "type": "quote",
+      "quote": "Do not threaten us. We are ready for war.",
+      "who": "Abbas Araghchi",
+      "role": "Foreign Minister of Iran",
+      "vo": "Foreign Minister Abbas Araghchi said any new attack would threaten the wider region. He said he sees no serious intent from Washington to end the war."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Oil prices rose *sharply* on Thursday",
+        "Qatar and Oman hold *new talks*"
+      ],
+      "vo": "Oil prices jumped on Thursday on reports of possible new strikes. Qatar and Oman, which have mediated between the two sides, held new talks to ease tensions, officials in Doha say."
+    }
+  ],
+  "title": "Iran says it is ready for war as Trump weighs resuming strikes",
+  "caption": "Iran's foreign minister says the country is ready for a return to full-scale war, as President Trump weighs new US strikes. Trump says no decision has been made. The war, which began in late February, has disrupted shipping through the Strait of Hormuz and pushed up oil prices. Qatar and Oman are holding new talks to ease tensions.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "iran",
+    "middleeast"
+  ]
+}
