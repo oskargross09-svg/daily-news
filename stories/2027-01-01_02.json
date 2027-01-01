@@ -1,0 +1,82 @@
+{
+  "date": "2027-01-01",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, ANI",
+  "voice": "af_heart",
+  "say": {
+    "GG Sheikh": "Gee Gee Shake",
+    "Gurez": "Goo-rayz",
+    "Jitendra": "Jee-ten-dra"
+  },
+  "headline": {
+    "text": "Avalanche in Kashmir kills at least 36 villagers",
+    "context": "About 20 people are still missing, officials say.",
+    "vo": "An avalanche has buried a remote village in Indian-administered Kashmir. At least thirty-six bodies have been recovered so far, officials say."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "India",
+        "Pakistan"
+      ],
+      "bbox": [
+        67.0,
+        24.5,
+        85.0,
+        39.5
+      ],
+      "places": [
+        {
+          "name": "New Delhi",
+          "lat": 28.6139,
+          "lon": 77.209
+        },
+        {
+          "name": "GG Sheikh",
+          "lat": 34.556,
+          "lon": 75.054,
+          "main": true
+        }
+      ],
+      "text": "Cut off by the heaviest snow in *decades*",
+      "vo": "The village of GG Sheikh lies in the Gurez Valley, near the Line of Control between India and Pakistan. Heavy snow had cut the area off for about a week, with up to four metres in places."
+    },
+    {
+      "type": "stat",
+      "number": "36",
+      "label": "bodies recovered so far, officials say",
+      "text": "About *20* people are still missing",
+      "vo": "About twenty people are still missing, officials say. Federal minister Jitendra Singh has said at least sixty-five people are feared dead, but the confirmed count is lower so far."
+    },
+    {
+      "type": "timeline",
+      "title": "How it unfolded",
+      "items": [
+        {
+          "when": "Dec 26",
+          "what": "Heavy snow begins"
+        },
+        {
+          "when": "Dec 31",
+          "what": "Villager raises the alarm"
+        },
+        {
+          "when": "Jan 1",
+          "what": "Army and villagers search"
+        }
+      ],
+      "vo": "Heavy snow began falling across Kashmir on December twenty-sixth. The avalanche likely struck days before a resident reached a phone signal on Thursday and raised the alarm. On Friday, army teams and villagers searched through deep snow, with helicopters bringing in supplies."
+    }
+  ],
+  "title": "Avalanche buries village in Kashmir, at least 36 dead",
+  "caption": "An avalanche has buried the village of GG Sheikh in the Gurez Valley of Indian-administered Kashmir, near the Line of Control. At least 36 bodies have been recovered and about 20 people are still missing, officials say. The area had been cut off for about a week by heavy snow, and the alarm was raised only days after the avalanche struck. Army teams and villagers are still searching.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "kashmir",
+    "avalanche"
+  ]
+}
