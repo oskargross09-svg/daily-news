@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-02",
+  "edition": "evening",
+  "category": "world",
+  "source": "AP, Gulf News",
+  "voice": "af_heart",
+  "say": {},
+  "headline": {
+    "text": "Iran retaliates across the Middle East",
+    "context": "At least 97 killed in Iran, health ministry says.",
+    "vo": "Iran has struck back across the Middle East after a day of new US and Israeli strikes. Iran's health ministry says at least ninety-seven people have been killed inside the country."
+  },
+  "beats": [
+    {
+      "type": "stat",
+      "number": "389",
+      "label": "people wounded in Iran, health ministry says",
+      "text": "At least *97* dead since Friday night",
+      "vo": "The ministry says three hundred and eighty-nine people were wounded since Friday night. Iranian state media report deaths in Mashhad, Bandar Abbas and Fars province."
+    },
+    {
+      "type": "map",
+      "focus": [
+        "Saudi Arabia",
+        "Kuwait",
+        "United Arab Emirates",
+        "Iran"
+      ],
+      "bbox": [
+        40.0,
+        21.0,
+        59.0,
+        31.5
+      ],
+      "places": [
+        {
+          "name": "Riyadh",
+          "lat": 24.7136,
+          "lon": 46.6753,
+          "main": true
+        },
+        {
+          "name": "Kuwait City",
+          "lat": 29.3759,
+          "lon": 47.9774
+        },
+        {
+          "name": "Dubai",
+          "lat": 25.2048,
+          "lon": 55.2708
+        }
+      ],
+      "text": [
+        "Missile debris kills *12* in Riyadh, officials say",
+        "Deaths also reported in *Kuwait* and Dubai"
+      ],
+      "vo": "Iran fired missiles and drones at Israel and several Gulf states. Saudi civil defence says debris from two intercepted missiles killed twelve people in Riyadh. Kuwait and the United Arab Emirates also reported deaths from falling debris."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Supreme leader's fate is *disputed*",
+        "Trump puts the chance he was killed at *50-50*"
+      ],
+      "vo": "Israeli media report that supreme leader Mojtaba Khamenei was killed. Iran's Revolutionary Guard commander denies it. President Trump puts the chance at fifty-fifty, and says the campaign is not over."
+    }
+  ],
+  "title": "Iran retaliates across the Middle East as death toll rises",
+  "caption": "Iran has fired missiles and drones at Israel and Gulf states after new US and Israeli strikes. Iran's health ministry says at least 97 people have been killed in Iran, and Saudi officials say missile debris killed 12 people in Riyadh. The fate of supreme leader Mojtaba Khamenei remains disputed.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "iran",
+    "middleeast"
+  ]
+}
