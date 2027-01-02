@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-02",
+  "edition": "morning",
+  "category": "world",
+  "source": "AP, CBS News",
+  "voice": "af_heart",
+  "say": {
+    "Jalili": "Jah-lee-lee"
+  },
+  "headline": {
+    "text": "US and Israel launch new strikes on Iran",
+    "context": "The supreme leader's fate is unknown.",
+    "vo": "The United States and Israel have launched new strikes on Iran, ending a months-long lull in the war. Israel targeted supreme leader Mojtaba Khamenei, AP reports. His fate is unknown."
+  },
+  "beats": [
+    {
+      "type": "map",
+      "focus": [
+        "Iran"
+      ],
+      "bbox": [
+        43.0,
+        24.0,
+        64.0,
+        40.5
+      ],
+      "places": [
+        {
+          "name": "Tehran",
+          "lat": 35.6892,
+          "lon": 51.389,
+          "main": true
+        },
+        {
+          "name": "Mashhad",
+          "lat": 36.2605,
+          "lon": 59.6168
+        },
+        {
+          "name": "Bandar Abbas",
+          "lat": 27.1832,
+          "lon": 56.2666
+        }
+      ],
+      "text": [
+        "Explosions reported in *Tehran* and other cities",
+        "Senior official *Saeed Jalili* killed, Iranian media say"
+      ],
+      "vo": "Iranian state media reported explosions in Tehran, Mashhad and other cities. Israel says it hit commanders, missile sites and air defences. Iranian media say senior official Saeed Jalili was killed."
+    },
+    {
+      "type": "statement",
+      "text": [
+        "Iran fires *missiles* at Israel and Gulf states",
+        "Saudi Arabia says it intercepted *five* missiles"
+      ],
+      "vo": "Iran's Revolutionary Guard says it has launched missile and drone strikes in response. Sirens sounded in Jerusalem, and Saudi Arabia says it intercepted five ballistic missiles. Kuwait also reported missile threats."
+    },
+    {
+      "type": "quote",
+      "quote": "I'm not really looking for negotiations.",
+      "who": "Donald Trump",
+      "role": "US President, to The New York Times",
+      "vo": "President Trump told The New York Times he is not looking for a deal. He is due to speak to reporters on Saturday."
+    }
+  ],
+  "title": "US and Israel launch new strikes on Iran, supreme leader's fate unknown",
+  "caption": "The United States and Israel have launched new joint strikes on Iran, with explosions reported in Tehran, Mashhad and other cities. Israel targeted supreme leader Mojtaba Khamenei, whose fate is unknown, and Iranian media say senior official Saeed Jalili was killed. Iran has fired missiles at Israel and Gulf states. President Trump is due to speak to reporters on Saturday.",
+  "hashtags": [
+    "world",
+    "news",
+    "dailynews",
+    "iran",
+    "israel"
+  ]
+}
